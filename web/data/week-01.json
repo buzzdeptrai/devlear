@@ -1,0 +1,950 @@
+{
+  "week": 1,
+  "topic": "Introduce Yourself",
+  "goal": "Gioi thieu ban than 30 giay bang tieng Anh",
+  "phase": "Survival English",
+  "phaseNumber": 1,
+  "totalVocabulary": 32,
+  "days": [
+    {
+      "id": "w01d01",
+      "day": 1,
+      "title": "Introduce Yourself Basics",
+      "description": "Noi duoc 3 cau gioi thieu ban than co ban",
+      "duration": 30,
+      "warmup": {
+        "instruction": "Day la bai dau tien! Hay doc to 3 cau nay:",
+        "sentences": [
+          "Hello!",
+          "My name is Viet.",
+          "Nice to meet you."
+        ],
+        "pronunciationNotes": [
+          { "word": "Hello", "ipa": "/həˈloʊ/", "tip": "hə-LÔU" },
+          { "word": "Nice", "ipa": "/naɪs/", "tip": "NAI-s" },
+          { "word": "Meet", "ipa": "/miːt/", "tip": "MÍT (kéo dài)" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "developer",
+          "ipa": "/dɪˈveləpər/",
+          "pronunciationVi": "đi-VE-lơ-pơ",
+          "meaning": "Lập trình viên",
+          "example": "I'm a backend developer.",
+          "category": "job-title",
+          "audioTip": "Nhấn âm 2 (VE). Người Việt hay nhấn âm 1 sai. Nhớ đọc âm 'r' cuối nhẹ."
+        },
+        {
+          "word": "backend",
+          "ipa": "/ˈbækend/",
+          "pronunciationVi": "BÉC-en-đ",
+          "meaning": "Phía server (xử lý logic, database)",
+          "example": "I'm a backend developer.",
+          "category": "tech-term",
+          "audioTip": "Nhấn âm 1 (BÉC). Nhớ đọc âm D cuối - đừng nuốt!"
+        },
+        {
+          "word": "company",
+          "ipa": "/ˈkʌmpəni/",
+          "pronunciationVi": "CÁM-pơ-ni",
+          "meaning": "Công ty",
+          "example": "I work at a tech company.",
+          "category": "workplace",
+          "audioTip": "Nhấn âm 1 (CÁM). Âm 'o' đọc như 'á' trong tiếng Việt."
+        },
+        {
+          "word": "team",
+          "ipa": "/tiːm/",
+          "pronunciationVi": "TIM (kéo dài)",
+          "meaning": "Nhóm/đội",
+          "example": "My team has 5 members.",
+          "category": "workplace",
+          "audioTip": "Kéo dài âm 'i': TI-I-M. Không phải 'tim' ngắn như tiếng Việt."
+        },
+        {
+          "word": "project",
+          "ipa": "/ˈprɑːdʒekt/",
+          "pronunciationVi": "PRO-dzhéc-T",
+          "meaning": "Dự án",
+          "example": "I work on the booking project.",
+          "category": "work",
+          "audioTip": "Danh từ: nhấn âm 1 (PRO). Nhớ đọc âm T cuối thật rõ - đừng nuốt!"
+        },
+        {
+          "word": "experience",
+          "ipa": "/ɪkˈspɪriəns/",
+          "pronunciationVi": "éc-SPIE-ri-ần-S",
+          "meaning": "Kinh nghiệm",
+          "example": "I have 5 years of experience in PHP.",
+          "category": "career",
+          "audioTip": "Nhấn âm 2 (SPIR). Nhớ đọc âm S cuối. Người Việt hay nuốt âm cuối."
+        },
+        {
+          "word": "specialize",
+          "ipa": "/ˈspeʃəlaɪz/",
+          "pronunciationVi": "SPE-shơ-lai-Z",
+          "meaning": "Chuyên về",
+          "example": "I specialize in backend development and AI.",
+          "category": "career",
+          "audioTip": "Âm cuối là Z (rung dây thanh). Khác với S (không rung). Đặt tay lên cổ để cảm nhận."
+        },
+        {
+          "word": "currently",
+          "ipa": "/ˈkɜːrəntli/",
+          "pronunciationVi": "CƠ-rần-li",
+          "meaning": "Hiện tại",
+          "example": "I'm currently working on a chatbot project.",
+          "category": "time",
+          "audioTip": "Nhấn âm 1 (CƠ). Âm 'r' cuộn lưỡi lên, không chạm vòm miệng."
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "I'm + [job title]",
+          "explanation": "Giới thiệu nghề nghiệp. Dùng 'a/an' trước nghề.",
+          "examples": [
+            "I'm a backend developer.",
+            "I'm a software engineer.",
+            "I'm a full-stack developer."
+          ]
+        },
+        {
+          "pattern": "I work at/on + [company/project]",
+          "explanation": "'at' dùng với tên công ty. 'on' dùng với tên project.",
+          "examples": [
+            "I work at ABC company.",
+            "I work on the booking system.",
+            "I work at a tech startup."
+          ]
+        },
+        {
+          "pattern": "I have + [number] years of experience in + [field]",
+          "explanation": "Nói về kinh nghiệm. Dùng 'in' trước lĩnh vực.",
+          "examples": [
+            "I have 5 years of experience in PHP.",
+            "I have 3 years of experience in backend development.",
+            "I have 2 years of experience in AI."
+          ]
+        },
+        {
+          "pattern": "I specialize in + [skill/field]",
+          "explanation": "Nói về chuyên môn chính. Luôn dùng 'in' sau 'specialize'.",
+          "examples": [
+            "I specialize in backend development and AI.",
+            "I specialize in PHP and Laravel.",
+            "I specialize in building APIs."
+          ]
+        },
+        {
+          "pattern": "I'm currently + [V-ing]",
+          "explanation": "Nói về việc đang làm hiện tại. Động từ thêm '-ing'.",
+          "examples": [
+            "I'm currently working on a chatbot project.",
+            "I'm currently learning AI development.",
+            "I'm currently building a new feature."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "Self Introduction",
+        "text": "Hi, my name is Viet. I'm a backend developer from Vietnam. I work at [company name]. I have 5 years of experience in PHP and AI. I specialize in backend development. I'm currently working on a chatbot project. Nice to meet you!",
+        "note": "Điền thông tin thật của bạn vào chỗ trống. Đọc to 3 lần."
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Điền từ còn thiếu vào chỗ trống",
+          "items": [
+            { "sentence": "Hi, my _______ is Viet.", "answer": "name", "hint": "tên" },
+            { "sentence": "I'm a _______ developer.", "answer": "backend", "hint": "phía server" },
+            { "sentence": "I _______ at a tech company.", "answer": "work", "hint": "làm việc" },
+            { "sentence": "I have 5 _______ of experience.", "answer": "years", "hint": "năm" },
+            { "sentence": "I _______ in PHP and AI.", "answer": "specialize", "hint": "chuyên về" },
+            { "sentence": "I'm _______ working on a new project.", "answer": "currently", "hint": "hiện tại" }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Viết bài giới thiệu của BẠN (điền thông tin thật)",
+          "items": [
+            { "sentence": "Hi, my name is _______.", "answer": "", "hint": "tên thật của bạn" },
+            { "sentence": "I'm a _______ developer.", "answer": "", "hint": "backend/frontend/fullstack" },
+            { "sentence": "I work at _______.", "answer": "", "hint": "tên công ty" },
+            { "sentence": "I have _____ years of experience in _______.", "answer": "", "hint": "số năm + lĩnh vực" },
+            { "sentence": "I specialize in _______.", "answer": "", "hint": "chuyên môn chính" },
+            { "sentence": "I'm currently working on _______.", "answer": "", "hint": "project đang làm" }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Đồng nghiệp mới gặp lần đầu",
+          "items": [
+            {
+              "scenario": "New colleague meeting",
+              "prompt": "Roleplay as a new foreign colleague meeting me for the first time. Say 'Hi, nice to meet you! Tell me about yourself.' I will introduce myself in English. After I finish, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Âm cuối T, S, Z",
+        "description": "Người Việt hay nuốt âm cuối. Hôm nay tập đọc âm cuối thật rõ.",
+        "drills": [
+          "projecT → projecT → projecT",
+          "experienceS → experienceS → experienceS",
+          "specializeZ → specializeZ → specializeZ",
+          "backenD → backenD → backenD"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as a new foreign colleague meeting me for the first time. Say 'Hi, nice to meet you! Tell me about yourself.' I will introduce myself in English. After I finish, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+    },
+    {
+      "id": "w01d02",
+      "day": 2,
+      "title": "Your Skills",
+      "description": "Nói về kỹ năng lập trình, công nghệ bạn sử dụng",
+      "duration": 30,
+      "warmup": {
+        "instruction": "Nói to 5 câu này (không nhìn bài) để ôn Day 1:",
+        "sentences": [
+          "My name is Viet.",
+          "I'm a backend developer.",
+          "I specialize in PHP.",
+          "I have ___ years of experience.",
+          "Nice to meet you!"
+        ],
+        "pronunciationNotes": []
+      },
+      "vocabulary": [
+        {
+          "word": "skill",
+          "ipa": "/skɪl/",
+          "pronunciationVi": "SKIU",
+          "meaning": "Kỹ năng",
+          "example": "My main skill is PHP.",
+          "category": "career",
+          "audioTip": "Âm 'sk' đầu - đọc nhanh liền. Âm 'l' cuối - đầu lưỡi chạm vòm miệng."
+        },
+        {
+          "word": "familiar",
+          "ipa": "/fəˈmɪliər/",
+          "pronunciationVi": "phơ-MI-li-ơ",
+          "meaning": "Quen thuộc (với một công nghệ)",
+          "example": "I'm familiar with Laravel.",
+          "category": "proficiency",
+          "audioTip": "Nhấn âm 2 (MIL). Dùng với 'with': I'm familiar WITH something."
+        },
+        {
+          "word": "proficient",
+          "ipa": "/prəˈfɪʃənt/",
+          "pronunciationVi": "prơ-FI-shần",
+          "meaning": "Thành thạo",
+          "example": "I'm proficient in PHP.",
+          "category": "proficiency",
+          "audioTip": "Nhấn âm 2 (FI). Dùng với 'in': I'm proficient IN something. Mức độ cao hơn 'familiar'."
+        },
+        {
+          "word": "framework",
+          "ipa": "/ˈfreɪmwɜːrk/",
+          "pronunciationVi": "PHRÊM-uơk",
+          "meaning": "Khung phần mềm (Laravel, React...)",
+          "example": "I use Laravel framework.",
+          "category": "tech-term",
+          "audioTip": "Nhấn âm 1 (PHRÊM). Âm 'fr' đầu - môi dưới chạm răng trên rồi thổi hơi."
+        },
+        {
+          "word": "database",
+          "ipa": "/ˈdeɪtəbeɪs/",
+          "pronunciationVi": "ĐÊI-tơ-bêi-s",
+          "meaning": "Cơ sở dữ liệu (MySQL, PostgreSQL...)",
+          "example": "I work with MySQL database.",
+          "category": "tech-term",
+          "audioTip": "Nhấn âm 1 (ĐÊI). Âm 'base' đọc là 'bêi-s' không phải 'bay'. Nhớ âm S cuối."
+        },
+        {
+          "word": "build",
+          "ipa": "/bɪld/",
+          "pronunciationVi": "BIU-đ",
+          "meaning": "Xây dựng (API, hệ thống...)",
+          "example": "I build APIs and backend systems.",
+          "category": "action",
+          "audioTip": "Âm 'ui' không phải 'i' ngắn. Âm D cuối - rung nhẹ dây thanh."
+        },
+        {
+          "word": "tool",
+          "ipa": "/tuːl/",
+          "pronunciationVi": "TUU-ờ",
+          "meaning": "Công cụ (Docker, Git, VS Code...)",
+          "example": "I use Docker as a tool.",
+          "category": "tech-term",
+          "audioTip": "Âm 'oo' kéo dài. Âm 'l' cuối - đầu lưỡi chạm vòm miệng."
+        },
+        {
+          "word": "learning",
+          "ipa": "/ˈlɜːrnɪŋ/",
+          "pronunciationVi": "LƠ-ning",
+          "meaning": "Đang học",
+          "example": "I'm learning AI development.",
+          "category": "action",
+          "audioTip": "Nhấn âm 1 (LƠ). Âm 'r' giữa - cuộn lưỡi. Âm 'ng' cuối - như 'ng' trong tiếng Việt."
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "My main skill is + [skill]",
+          "explanation": "Nói về kỹ năng chính. Dùng 'is' vì 'skill' số ít. Nhiều kỹ năng: 'My main skills are...'",
+          "examples": [
+            "My main skill is backend development.",
+            "My main skill is PHP.",
+            "My main skills are PHP and Laravel."
+          ]
+        },
+        {
+          "pattern": "I'm proficient in + [technology]",
+          "explanation": "Nói về công nghệ thành thạo. Mức độ cao nhất - bạn rất giỏi cái này.",
+          "examples": [
+            "I'm proficient in PHP and MySQL.",
+            "I'm proficient in Laravel.",
+            "I'm proficient in backend development."
+          ]
+        },
+        {
+          "pattern": "I'm familiar with + [technology]",
+          "explanation": "Nói về công nghệ biết dùng nhưng chưa chuyên sâu. Mức trung bình.",
+          "examples": [
+            "I'm familiar with Docker and Redis.",
+            "I'm familiar with React.",
+            "I'm familiar with AWS services."
+          ]
+        },
+        {
+          "pattern": "I'm good at + [V-ing]",
+          "explanation": "Nói về việc bạn giỏi. Dùng động từ dạng -ing.",
+          "examples": [
+            "I'm good at building APIs.",
+            "I'm good at debugging code.",
+            "I'm good at solving problems."
+          ]
+        },
+        {
+          "pattern": "I'm learning + [technology/skill]",
+          "explanation": "Nói về điều đang học thêm. Thể hiện sự cầu tiến - rất tốt trong phỏng vấn.",
+          "examples": [
+            "I'm learning AI development.",
+            "I'm interested in machine learning.",
+            "I want to improve my English."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "Talking About Skills",
+        "text": "My main skills are PHP and backend development. I'm proficient in Laravel and MySQL. I build APIs and backend systems. I'm also familiar with Docker and Redis. Right now, I'm learning AI development. I want to improve my English for work.",
+        "note": "Thay thế tên công nghệ bằng công nghệ thật của bạn."
+      },
+      "exercises": [
+        {
+          "type": "reorder",
+          "instruction": "Sắp xếp các từ thành câu hoàn chỉnh",
+          "items": [
+            { "words": ["proficient", "I'm", "PHP", "in"], "answer": "I'm proficient in PHP." },
+            { "words": ["skill", "main", "is", "my", "backend"], "answer": "My main skill is backend." },
+            { "words": ["familiar", "Docker", "with", "I'm"], "answer": "I'm familiar with Docker." },
+            { "words": ["learning", "I'm", "AI", "development"], "answer": "I'm learning AI development." },
+            { "words": ["APIs", "I", "build", "and", "backend systems"], "answer": "I build APIs and backend systems." }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Viết về kỹ năng THẬT của bạn",
+          "items": [
+            { "sentence": "My main skills are _______ and _______.", "answer": "", "hint": "2 kỹ năng chính" },
+            { "sentence": "I'm proficient in _______.", "answer": "", "hint": "công nghệ thành thạo nhất" },
+            { "sentence": "I build _______.", "answer": "", "hint": "bạn xây dựng gì?" },
+            { "sentence": "I'm also familiar with _______.", "answer": "", "hint": "công nghệ biết dùng" },
+            { "sentence": "Right now, I'm learning _______.", "answer": "", "hint": "đang học gì?" }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Tech lead phỏng vấn bạn",
+          "items": [
+            {
+              "scenario": "Tech lead interview",
+              "prompt": "Roleplay as a tech lead interviewing me. Ask me: 'What are your main technical skills?' and 'What technologies do you work with?' I will answer in English. Correct my mistakes gently. Explain in Vietnamese."
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Âm 'l' cuối và âm 'sk' đầu",
+        "description": "Âm 'l' cuối phải để đầu lưỡi chạm vòm miệng. Âm 'sk' đọc nhanh liền.",
+        "drills": [
+          "skiLL → skiLL → skiLL",
+          "tooL → tooL → tooL",
+          "buiLD → buiLD → buiLD",
+          "proFICient → proFICient → proFICient"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as a tech lead interviewing me. Ask me: 'What are your main technical skills?' and 'What technologies do you work with?' I will answer in English. Correct my mistakes gently. Explain in Vietnamese."
+    },
+    {
+      "id": "w01d03",
+      "day": 3,
+      "title": "Team & Company",
+      "description": "Nói về team, công ty, vai trò trong dự án",
+      "duration": 30,
+      "warmup": {
+        "instruction": "Trả lời nhanh (nói to) để ôn Day 1+2:",
+        "sentences": [
+          "Q: What's your name? → A: My name is ___.",
+          "Q: What do you do? → A: I'm a ___ developer.",
+          "Q: What are your main skills? → A: My main skills are ___."
+        ],
+        "pronunciationNotes": []
+      },
+      "vocabulary": [
+        {
+          "word": "colleague",
+          "ipa": "/ˈkɑːliːɡ/",
+          "pronunciationVi": "CO-líg",
+          "meaning": "Đồng nghiệp",
+          "example": "I have 5 colleagues in my team.",
+          "category": "workplace",
+          "audioTip": "Chỉ có 2 âm tiết, nhấn âm 1 (CO). Không phải 3 âm tiết. Đọc 'league' ở cuối."
+        },
+        {
+          "word": "manager",
+          "ipa": "/ˈmænɪdʒər/",
+          "pronunciationVi": "MÉ-nơ-dzhơ",
+          "meaning": "Quản lý",
+          "example": "My manager is from Japan.",
+          "category": "job-title",
+          "audioTip": "Nhấn âm 1 (MÉ). Âm 'a' đọc rộng miệng như 'ae'. Âm 'ger' cuối đọc nhẹ."
+        },
+        {
+          "word": "responsible",
+          "ipa": "/rɪˈspɑːnsəbl/",
+          "pronunciationVi": "ri-SPON-sơ-bồ",
+          "meaning": "Chịu trách nhiệm",
+          "example": "I'm responsible for the API.",
+          "category": "role",
+          "audioTip": "Nhấn âm 2 (SPON). Dùng với 'for': I'm responsible FOR something."
+        },
+        {
+          "word": "handle",
+          "ipa": "/ˈhændl/",
+          "pronunciationVi": "HEN-đồ",
+          "meaning": "Xử lý (công việc, vấn đề)",
+          "example": "I handle backend tasks.",
+          "category": "action",
+          "audioTip": "Nhấn âm 1 (HEN). Âm 'le' cuối đọc nhẹ, gần như 'đồ'."
+        },
+        {
+          "word": "department",
+          "ipa": "/dɪˈpɑːrtmənt/",
+          "pronunciationVi": "đi-PAR-mần",
+          "meaning": "Phòng ban",
+          "example": "I'm in the Engineering department.",
+          "category": "workplace",
+          "audioTip": "Nhấn âm 2 (PAR). Âm T cuối đọc nhẹ nhưng phải có."
+        },
+        {
+          "word": "client",
+          "ipa": "/ˈklaɪənt/",
+          "pronunciationVi": "CLAI-ần",
+          "meaning": "Khách hàng (người trả tiền cho dự án)",
+          "example": "Our client is from Singapore.",
+          "category": "workplace",
+          "audioTip": "Nhấn âm 1 (CLAI). Âm T cuối phải đọc. Không nuốt!"
+        },
+        {
+          "word": "based in",
+          "ipa": "/beɪst ɪn/",
+          "pronunciationVi": "BÊI-s-đ in",
+          "meaning": "Đặt tại (địa điểm)",
+          "example": "Our company is based in Ho Chi Minh.",
+          "category": "location",
+          "audioTip": "Âm D cuối 'based' nối liền với 'in'. Đọc liền: 'BÊIS-đin'."
+        },
+        {
+          "word": "member",
+          "ipa": "/ˈmembər/",
+          "pronunciationVi": "MEM-bơ",
+          "meaning": "Thành viên",
+          "example": "I'm a member of the backend team.",
+          "category": "workplace",
+          "audioTip": "Nhấn âm 1 (MEM). Âm 'ber' cuối đọc nhẹ. Dùng với 'of': member OF the team."
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "I work at + [company]. It's a + [type] company based in + [city].",
+          "explanation": "Giới thiệu công ty: tên, loại hình, vị trí. Câu combo rất hữu ích.",
+          "examples": [
+            "I work at ABC Tech. It's a tech company based in Ho Chi Minh.",
+            "I work at XYZ Corp. It's a software company based in Hanoi.",
+            "I work at a startup. It's a fintech company based in Singapore."
+          ]
+        },
+        {
+          "pattern": "My team has + [number] members.",
+          "explanation": "Nói về số lượng thành viên trong team.",
+          "examples": [
+            "My team has 5 members.",
+            "Our team has about 8 people.",
+            "I'm a member of a team of 6."
+          ]
+        },
+        {
+          "pattern": "I'm responsible for + [task/area]",
+          "explanation": "Nói về trách nhiệm chính trong công việc. Luôn dùng 'for' theo sau.",
+          "examples": [
+            "I'm responsible for the backend API.",
+            "I'm responsible for database management.",
+            "I'm responsible for building new features."
+          ]
+        },
+        {
+          "pattern": "I handle + [tasks]",
+          "explanation": "Nói về các công việc bạn xử lý. Ngắn gọn hơn 'responsible for'.",
+          "examples": [
+            "I handle backend tasks.",
+            "I handle database and server tasks.",
+            "I handle API integrations."
+          ]
+        },
+        {
+          "pattern": "I work closely with + [team/person]",
+          "explanation": "Nói về người/team bạn làm việc chung. 'Closely' = hợp tác chặt chẽ.",
+          "examples": [
+            "I work closely with the frontend team.",
+            "I work closely with the QA team.",
+            "I work closely with my manager on project planning."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "About My Team & Company",
+        "text": "I work at ABC Tech. It's a software company based in Ho Chi Minh. Our company has about 50 employees. I'm a member of the backend team. My team has 5 members. I'm responsible for building APIs and database management. I work closely with the frontend and QA teams. Our client is from Singapore.",
+        "note": "Thay thế thông tin bằng thông tin thật của công ty và team bạn."
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Chọn từ đúng để điền vào chỗ trống",
+          "items": [
+            { "sentence": "I have 5 _______ in my team.", "answer": "colleagues", "hint": "đồng nghiệp" },
+            { "sentence": "My _______ is from Japan.", "answer": "manager", "hint": "quản lý" },
+            { "sentence": "I _______ backend tasks every day.", "answer": "handle", "hint": "xử lý" },
+            { "sentence": "I'm in the Engineering _______.", "answer": "department", "hint": "phòng ban" },
+            { "sentence": "Our _______ is from Singapore.", "answer": "client", "hint": "khách hàng" },
+            { "sentence": "I'm a _______ of the backend team.", "answer": "member", "hint": "thành viên" }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Viết về team THẬT của bạn",
+          "items": [
+            { "sentence": "I work at _______. It's a _______ company.", "answer": "", "hint": "tên công ty + loại hình" },
+            { "sentence": "Our company is based in _______.", "answer": "", "hint": "thành phố" },
+            { "sentence": "I'm a member of the _______ team.", "answer": "", "hint": "tên team" },
+            { "sentence": "My team has _____ members.", "answer": "", "hint": "số lượng thành viên" },
+            { "sentence": "I'm responsible for _______.", "answer": "", "hint": "công việc chịu trách nhiệm" },
+            { "sentence": "I work closely with _______.", "answer": "", "hint": "team/người làm chung" }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Khách hàng mới gặp team",
+          "items": [
+            {
+              "scenario": "Client meeting the team",
+              "prompt": "Roleplay as a new client meeting my team for the first time. Ask me about: my company, my team, my role, and what I handle. I will answer in English. Correct my 2-3 main mistakes. Explain in Vietnamese."
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Âm T cuối và cụm phụ âm",
+        "description": "Nhiều từ hôm nay có âm T cuối (client, department). Đọc rõ âm cuối.",
+        "drills": [
+          "clienT → clienT → clienT",
+          "departmenT → departmenT → departmenT",
+          "baseD in → baseD in → baseD in",
+          "responsiBLE → responsiBLE → responsiBLE"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as a new client meeting my team for the first time. Ask me about: my company, my team, my role, and what I handle. I will answer in English. Correct my 2-3 main mistakes. Explain in Vietnamese."
+    },
+    {
+      "id": "w01d04",
+      "day": 4,
+      "title": "Current Project",
+      "description": "Mô tả dự án đang làm bằng tiếng Anh",
+      "duration": 30,
+      "warmup": {
+        "instruction": "30-second challenge! Nói không nhìn bài (ôn Day 1-3):",
+        "sentences": [
+          "Hi, I'm Viet. I'm a backend developer at [company].",
+          "My main skills are PHP and AI.",
+          "I'm a member of the backend team.",
+          "I'm responsible for building APIs."
+        ],
+        "pronunciationNotes": []
+      },
+      "vocabulary": [
+        {
+          "word": "feature",
+          "ipa": "/ˈfiːtʃər/",
+          "pronunciationVi": "PHI-chơ",
+          "meaning": "Tính năng (của sản phẩm)",
+          "example": "I'm building a new feature.",
+          "category": "product",
+          "audioTip": "Nhấn âm 1 (PHI). Âm 'ture' đọc như 'chơ'. Giống 'teacher' nhưng bỏ 'tea'."
+        },
+        {
+          "word": "develop",
+          "ipa": "/dɪˈveləp/",
+          "pronunciationVi": "đi-VE-lợp",
+          "meaning": "Phát triển (phần mềm, tính năng)",
+          "example": "We develop web applications.",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (VE). Âm P cuối đọc nhẹ. Khác với 'developer' (thêm 'er')."
+        },
+        {
+          "word": "integrate",
+          "ipa": "/ˈɪntɪɡreɪt/",
+          "pronunciationVi": "IN-tơ-grêi-t",
+          "meaning": "Tích hợp (2 hệ thống với nhau)",
+          "example": "We integrate with payment API.",
+          "category": "tech-term",
+          "audioTip": "Nhấn âm 1 (IN). Âm T cuối đọc nhẹ. Người Việt hay nhấn sai âm cuối."
+        },
+        {
+          "word": "progress",
+          "ipa": "/ˈprɑːɡres/",
+          "pronunciationVi": "PRO-grés",
+          "meaning": "Tiến độ",
+          "example": "The progress is about 70%.",
+          "category": "project",
+          "audioTip": "Danh từ: nhấn âm 1 (PRO). Động từ: nhấn âm 2 (proGRESS). Ở đây là danh từ."
+        },
+        {
+          "word": "deadline",
+          "ipa": "/ˈdedlaɪn/",
+          "pronunciationVi": "ĐÉT-lai-n",
+          "meaning": "Hạn chót (ngày phải xong)",
+          "example": "The deadline is next Friday.",
+          "category": "project",
+          "audioTip": "Nhấn âm 1 (ĐÉT). Âm N cuối phải đọc. Từ ghép: dead + line."
+        },
+        {
+          "word": "launch",
+          "ipa": "/lɔːntʃ/",
+          "pronunciationVi": "LOON-ch",
+          "meaning": "Ra mắt (sản phẩm, tính năng)",
+          "example": "We plan to launch next month.",
+          "category": "project",
+          "audioTip": "Âm 'au' đọc như 'o' dài. Âm 'ch' cuối giống 'ch' trong tiếng Việt."
+        },
+        {
+          "word": "user",
+          "ipa": "/ˈjuːzər/",
+          "pronunciationVi": "IU-zơ",
+          "meaning": "Người dùng (dùng app/website)",
+          "example": "The app has 1000 users.",
+          "category": "product",
+          "audioTip": "Nhấn âm 1 (IU). Âm 'z' giữa - rung dây thanh. Âm 'er' cuối đọc nhẹ."
+        },
+        {
+          "word": "purpose",
+          "ipa": "/ˈpɜːrpəs/",
+          "pronunciationVi": "PƠ-pợs",
+          "meaning": "Mục đích",
+          "example": "The purpose of this API is to manage bookings.",
+          "category": "general",
+          "audioTip": "Nhấn âm 1 (PƠ). Âm S cuối phải đọc. Dùng với 'of': the purpose OF."
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "I'm working on + [project name/description]",
+          "explanation": "Mô tả dự án đang làm. Thì hiện tại tiếp diễn vì đang làm.",
+          "examples": [
+            "I'm working on a hotel booking system.",
+            "I'm working on an e-commerce platform.",
+            "I'm working on a chatbot for customer service."
+          ]
+        },
+        {
+          "pattern": "It's a + [description]. The purpose is to + [verb].",
+          "explanation": "Giải thích dự án là gì và mục đích của nó.",
+          "examples": [
+            "It's a web application for managing hotel reservations. The purpose is to help hotels manage bookings online.",
+            "It's a mobile app for food delivery. The purpose is to connect restaurants with customers.",
+            "It's an internal tool. The purpose is to automate testing."
+          ]
+        },
+        {
+          "pattern": "I develop/build + [what you make]",
+          "explanation": "Nói về phần bạn phụ trách trong dự án.",
+          "examples": [
+            "I develop the backend API using PHP and Laravel.",
+            "I build the payment integration module.",
+            "I develop APIs for the mobile app."
+          ]
+        },
+        {
+          "pattern": "The progress is about + [X]%. The deadline is + [date].",
+          "explanation": "Báo cáo tiến độ và thời hạn. Rất hữu ích trong meeting.",
+          "examples": [
+            "The progress is about 60%. The deadline is next month.",
+            "The progress is about 80%. The deadline is March 30th.",
+            "We're about 50% done. The deadline is in two weeks."
+          ]
+        },
+        {
+          "pattern": "We plan to launch + in/on + [time]",
+          "explanation": "Nói về kế hoạch ra mắt. 'in' + tháng/mùa. 'on' + ngày cụ thể.",
+          "examples": [
+            "We plan to launch in April.",
+            "We plan to launch on April 15th.",
+            "We expect to launch next quarter."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "About My Current Project",
+        "text": "I'm working on a hotel booking system. It's a web application for managing hotel reservations. The purpose is to help hotels manage bookings online. I develop the backend API using PHP and Laravel. Right now, I'm building the payment integration feature. The progress is about 60%. The deadline is next month. We plan to launch in April.",
+        "note": "Thay thế tên project, công nghệ, tiến độ bằng thông tin thật của bạn."
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Chọn từ đúng để hoàn thành câu",
+          "items": [
+            { "sentence": "I'm building a new _______.", "answer": "feature", "hint": "tính năng" },
+            { "sentence": "We _______ web applications.", "answer": "develop", "hint": "phát triển" },
+            { "sentence": "We _______ with payment API.", "answer": "integrate", "hint": "tích hợp" },
+            { "sentence": "The _______ is about 70%.", "answer": "progress", "hint": "tiến độ" },
+            { "sentence": "The _______ is next Friday.", "answer": "deadline", "hint": "hạn chót" },
+            { "sentence": "We plan to _______ next month.", "answer": "launch", "hint": "ra mắt" }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Mô tả project THẬT của bạn",
+          "items": [
+            { "sentence": "I'm working on _______.", "answer": "", "hint": "tên dự án" },
+            { "sentence": "It's a _______.", "answer": "", "hint": "loại ứng dụng" },
+            { "sentence": "The purpose is to _______.", "answer": "", "hint": "mục đích" },
+            { "sentence": "I develop _______.", "answer": "", "hint": "bạn làm phần gì" },
+            { "sentence": "Right now, I'm building _______.", "answer": "", "hint": "tính năng đang làm" },
+            { "sentence": "The progress is about _______.", "answer": "", "hint": "phần trăm" },
+            { "sentence": "The deadline is _______.", "answer": "", "hint": "ngày/tháng" }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Sếp hỏi về dự án",
+          "items": [
+            {
+              "scenario": "Boss asking about current project",
+              "prompt": "Roleplay as my foreign boss asking about my current project. Ask me 5 questions about the project: what it is, purpose, my role, progress, and deadline. I will answer in English. Correct 2-3 main mistakes. Explain in Vietnamese. Be encouraging!"
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Trọng âm danh từ vs động từ",
+        "description": "Danh từ nhấn âm 1 (PROject, PROgress). Động từ nhấn âm 2 (proGRESS). Đây là quy tắc quan trọng!",
+        "drills": [
+          "PROject (danh từ) ↔ proJECT (động từ)",
+          "PROgress (danh từ) ↔ proGRESS (động từ)",
+          "INtegrate → INtegrate → INtegrate",
+          "deadLINE → deadLINE → deadLINE"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as my foreign boss asking about my current project. Ask me 5 questions about the project: what it is, purpose, my role, progress, and deadline. I will answer in English. Correct 2-3 main mistakes. Explain in Vietnamese. Be encouraging!"
+    },
+    {
+      "id": "w01d05",
+      "day": 5,
+      "title": "Review & Practice",
+      "description": "Ôn tập tất cả Day 1-4, luyện nói liền mạch 1 phút",
+      "duration": 30,
+      "isReview": true,
+      "warmup": {
+        "instruction": "Ôn nhanh: Đọc nghĩa tiếng Việt, nói từ tiếng Anh (không nhìn bài)",
+        "sentences": [],
+        "pronunciationNotes": []
+      },
+      "vocabulary": [],
+      "reviewQuiz": {
+        "instruction": "Đọc nghĩa tiếng Việt, trả lời bằng tiếng Anh. Không nhìn bài!",
+        "items": [
+          { "meaningVi": "Lập trình viên", "answer": "developer", "day": 1 },
+          { "meaningVi": "Phía server", "answer": "backend", "day": 1 },
+          { "meaningVi": "Công ty", "answer": "company", "day": 1 },
+          { "meaningVi": "Nhóm/đội", "answer": "team", "day": 1 },
+          { "meaningVi": "Dự án", "answer": "project", "day": 1 },
+          { "meaningVi": "Kinh nghiệm", "answer": "experience", "day": 1 },
+          { "meaningVi": "Chuyên về", "answer": "specialize", "day": 1 },
+          { "meaningVi": "Hiện tại", "answer": "currently", "day": 1 },
+          { "meaningVi": "Kỹ năng", "answer": "skill", "day": 2 },
+          { "meaningVi": "Quen thuộc với", "answer": "familiar", "day": 2 },
+          { "meaningVi": "Thành thạo", "answer": "proficient", "day": 2 },
+          { "meaningVi": "Khung phần mềm", "answer": "framework", "day": 2 },
+          { "meaningVi": "Cơ sở dữ liệu", "answer": "database", "day": 2 },
+          { "meaningVi": "Xây dựng", "answer": "build", "day": 2 },
+          { "meaningVi": "Công cụ", "answer": "tool", "day": 2 },
+          { "meaningVi": "Đang học", "answer": "learning", "day": 2 },
+          { "meaningVi": "Đồng nghiệp", "answer": "colleague", "day": 3 },
+          { "meaningVi": "Quản lý", "answer": "manager", "day": 3 },
+          { "meaningVi": "Chịu trách nhiệm", "answer": "responsible", "day": 3 },
+          { "meaningVi": "Xử lý", "answer": "handle", "day": 3 },
+          { "meaningVi": "Phòng ban", "answer": "department", "day": 3 },
+          { "meaningVi": "Khách hàng", "answer": "client", "day": 3 },
+          { "meaningVi": "Đặt tại", "answer": "based in", "day": 3 },
+          { "meaningVi": "Thành viên", "answer": "member", "day": 3 },
+          { "meaningVi": "Tính năng", "answer": "feature", "day": 4 },
+          { "meaningVi": "Phát triển", "answer": "develop", "day": 4 },
+          { "meaningVi": "Tích hợp", "answer": "integrate", "day": 4 },
+          { "meaningVi": "Tiến độ", "answer": "progress", "day": 4 },
+          { "meaningVi": "Hạn chót", "answer": "deadline", "day": 4 },
+          { "meaningVi": "Ra mắt", "answer": "launch", "day": 4 },
+          { "meaningVi": "Người dùng", "answer": "user", "day": 4 },
+          { "meaningVi": "Mục đích", "answer": "purpose", "day": 4 }
+        ]
+      },
+      "patterns": [],
+      "fullIntroductionTemplate": {
+        "title": "Bài giới thiệu hoàn chỉnh (Day 1+2+3+4)",
+        "instruction": "Điền thông tin thật, đọc to 3 lần. Sau đó thử nói không nhìn bài trong 60 giây.",
+        "template": [
+          "Hi, my name is _______.",
+          "I'm a backend developer from Vietnam.",
+          "I work at _______. It's a _______ company based in _______.",
+          "",
+          "My main skills are _______ and _______.",
+          "I'm proficient in _______.",
+          "I'm also familiar with _______.",
+          "",
+          "I'm a member of the _______ team. We have _____ members.",
+          "I'm responsible for _______.",
+          "",
+          "Right now, I'm working on _______.",
+          "It's a _______.",
+          "I develop the _______.",
+          "The progress is about _____.",
+          "",
+          "I'm also learning _______.",
+          "Nice to meet you!"
+        ]
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Quick Quiz: Chọn từ đúng để hoàn thành câu",
+          "items": [
+            { "sentence": "I _______ in backend development.", "answer": "specialize", "hint": "chuyên về" },
+            { "sentence": "I'm _______ in PHP and MySQL.", "answer": "proficient", "hint": "thành thạo" },
+            { "sentence": "I'm _______ with Docker.", "answer": "familiar", "hint": "quen thuộc" },
+            { "sentence": "I'm _______ for the API.", "answer": "responsible", "hint": "chịu trách nhiệm" },
+            { "sentence": "I _______ backend tasks.", "answer": "handle", "hint": "xử lý" },
+            { "sentence": "The _______ is about 70%.", "answer": "progress", "hint": "tiến độ" },
+            { "sentence": "The _______ is next Friday.", "answer": "deadline", "hint": "hạn chót" },
+            { "sentence": "We plan to _______ next month.", "answer": "launch", "hint": "ra mắt" },
+            { "sentence": "I'm _______ a new feature.", "answer": "building", "hint": "xây dựng" },
+            { "sentence": "We _______ with payment API.", "answer": "integrate", "hint": "tích hợp" }
+          ]
+        },
+        {
+          "type": "reorder",
+          "instruction": "Sắp xếp các câu thành đoạn giới thiệu hoàn chỉnh (đánh số thứ tự)",
+          "items": [
+            {
+              "shuffled": [
+                "I'm responsible for building APIs.",
+                "Hi, my name is Viet.",
+                "The progress is about 60%.",
+                "I'm a backend developer.",
+                "My main skills are PHP and Laravel.",
+                "I'm working on a hotel booking system.",
+                "Nice to meet you!"
+              ],
+              "correctOrder": [
+                "Hi, my name is Viet.",
+                "I'm a backend developer.",
+                "My main skills are PHP and Laravel.",
+                "I'm responsible for building APIs.",
+                "I'm working on a hotel booking system.",
+                "The progress is about 60%.",
+                "Nice to meet you!"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay tổng hợp: Họp với khách hàng nước ngoài qua video call",
+          "items": [
+            {
+              "scenario": "Full client meeting via video call",
+              "prompt": "Roleplay as a foreign client from Singapore meeting me for the first time via video call. Follow this flow: 1) Greet me and ask me to introduce myself, 2) Ask about my technical skills, 3) Ask about my team, 4) Ask about the current project and progress, 5) Say 'Nice to meet you, looking forward to working together'. After the conversation, give me: Score X/10, Top 3 mistakes to fix, 1 thing I did well. Explain everything in Vietnamese."
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Tổng ôn phát âm tuần 1",
+        "description": "Ôn lại tất cả âm khó từ Day 1-4: âm cuối, trọng âm, nguyên âm dài/ngắn.",
+        "drills": [
+          "projecT, experienceS, specializeZ (âm cuối)",
+          "DEveloper, INtegrate, PROgress (trọng âm)",
+          "team (dài) vs tim (ngắn), build (dài) vs bit (ngắn)",
+          "colleague, responsible, department (đọc trọn từ)"
+        ]
+      },
+      "speakingChallenge": {
+        "title": "1-Minute Speaking Challenge",
+        "instruction": "Bấm đồng hồ 60 giây. Nói bài giới thiệu KHÔNG nhìn template. Không cần perfect - cứ nói!",
+        "selfAssessment": [
+          { "milestone": "Nói được 30 giây?", "points": 1 },
+          { "milestone": "Nói được 45 giây?", "points": 2 },
+          { "milestone": "Nói được 60 giây?", "points": 3 },
+          { "milestone": "Tự tin khi nói?", "points": 1 }
+        ]
+      },
+      "weekSummary": {
+        "totalWords": 32,
+        "wordsByDay": {
+          "day1": ["developer", "backend", "company", "team", "project", "experience", "specialize", "currently"],
+          "day2": ["skill", "familiar", "proficient", "framework", "database", "build", "tool", "learning"],
+          "day3": ["colleague", "manager", "responsible", "handle", "department", "client", "based in", "member"],
+          "day4": ["feature", "develop", "integrate", "progress", "deadline", "launch", "user", "purpose"]
+        },
+        "selfRating": {
+          "categories": [
+            { "name": "Từ vựng - nhớ được bao nhiêu", "maxScore": 10 },
+            { "name": "Nói - tự tin khi nói", "maxScore": 10 },
+            { "name": "Nghe - hiểu câu hỏi", "maxScore": 10 },
+            { "name": "Viết - viết câu đúng", "maxScore": 10 }
+          ]
+        },
+        "nextWeekPreview": {
+          "week": 2,
+          "topic": "My Work & Team",
+          "preview": [
+            "Mô tả công việc hàng ngày",
+            "Nói về lịch trình",
+            "I'm working on... vs I worked on...",
+            "Thì hiện tại đơn vs hiện tại tiếp diễn"
+          ]
+        }
+      },
+      "roleplayPrompt": "Roleplay as a foreign client from Singapore meeting me for the first time via video call. Follow this flow: 1) Greet me and ask me to introduce myself, 2) Ask about my technical skills, 3) Ask about my team, 4) Ask about the current project and progress, 5) Say 'Nice to meet you, looking forward to working together'. After the conversation, give me: Score X/10, Top 3 mistakes to fix, 1 thing I did well. Explain everything in Vietnamese."
+    }
+  ]
+}

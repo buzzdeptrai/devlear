@@ -1,0 +1,1420 @@
+{
+  "week": 2,
+  "topic": "Daily Tasks",
+  "goal": "Mô tả công việc cụ thể hàng ngày bằng tiếng Anh",
+  "phase": "Survival English",
+  "phaseNumber": 1,
+  "totalVocabulary": 32,
+  "days": [
+    {
+      "id": "w02d01",
+      "day": 1,
+      "title": "Coding Tasks",
+      "description": "Mô tả công việc coding hàng ngày: viết code, debug, refactor",
+      "duration": 30,
+      "warmup": {
+        "instruction": "Nói to 4 câu này (không nhìn bài) để ôn Week 2:",
+        "sentences": [
+          "I usually start work at 9 AM.",
+          "I'm working on a new feature right now.",
+          "I have a standup meeting every morning.",
+          "My team is collaborating on the project."
+        ],
+        "pronunciationNotes": [
+          {
+            "word": "usually",
+            "ipa": "/ˈjuːʒuəli/",
+            "tip": "IU-zhu-ơ-li"
+          },
+          {
+            "word": "collaborating",
+            "ipa": "/kəˈlæbəreɪtɪŋ/",
+            "tip": "cơ-LA-bơ-rêi-ting"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "implement",
+          "ipa": "/ˈɪmplɪment/",
+          "pronunciationVi": "IM-plơ-men",
+          "meaning": "Triển khai (code tính năng mới)",
+          "example": "I'm implementing the login feature.",
+          "category": "action",
+          "audioTip": "Nhấn âm 1 (IM). Âm T cuối đọc nhẹ. Động từ và danh từ phát âm giống nhau."
+        },
+        {
+          "word": "debug",
+          "ipa": "/diːˈbʌɡ/",
+          "pronunciationVi": "đi-BÁG",
+          "meaning": "Sửa lỗi (tìm và sửa bug trong code)",
+          "example": "I need to debug the login error.",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (BÁG). Âm 'de' đọc kéo dài: đi-i-BÁG. Không phải 'đề-bắc'."
+        },
+        {
+          "word": "refactor",
+          "ipa": "/riːˈfæktər/",
+          "pronunciationVi": "ri-PHÉC-tơ",
+          "meaning": "Tái cấu trúc code (viết lại cho sạch hơn)",
+          "example": "I'll refactor this code to make it cleaner.",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (PHÉC). Âm 're' đọc kéo dài. Âm 'tor' cuối đọc nhẹ như 'tơ'."
+        },
+        {
+          "word": "commit",
+          "ipa": "/kəˈmɪt/",
+          "pronunciationVi": "cơ-MIT",
+          "meaning": "Commit code (lưu thay đổi vào git)",
+          "example": "Let me commit my changes.",
+          "category": "tech-term",
+          "audioTip": "Nhấn âm 2 (MIT). Âm T cuối đọc rõ. Không phải 'com-mịt'."
+        },
+        {
+          "word": "push",
+          "ipa": "/pʊʃ/",
+          "pronunciationVi": "PUSH",
+          "meaning": "Đẩy code lên server (git push)",
+          "example": "I'll push the code to the remote branch.",
+          "category": "tech-term",
+          "audioTip": "Âm 'u' ngắn, tròn môi. Âm SH cuối như 'sh', không phải 's'. Đọc: PUSH."
+        },
+        {
+          "word": "pull request",
+          "ipa": "/pʊl rɪˈkwest/",
+          "pronunciationVi": "PUL ri-QUEST",
+          "meaning": "PR - yêu cầu merge code vào nhánh chính",
+          "example": "I created a PR for the login feature.",
+          "category": "tech-term",
+          "audioTip": "Hai từ ghép. 'Pull' nhấn mạnh. 'Request' nhấn âm 2 (QUEST). Viết tắt: PR."
+        },
+        {
+          "word": "branch",
+          "ipa": "/bræntʃ/",
+          "pronunciationVi": "BREN-ch",
+          "meaning": "Nhánh code (git branch)",
+          "example": "I created a new branch for this task.",
+          "category": "tech-term",
+          "audioTip": "Âm 'br' đọc liền. Âm 'a' mở rộng miệng như 'ae'. Âm CH cuối rõ ràng."
+        },
+        {
+          "word": "bug",
+          "ipa": "/bʌɡ/",
+          "pronunciationVi": "BÁG",
+          "meaning": "Lỗi trong phần mềm",
+          "example": "I found a bug in the payment module.",
+          "category": "tech-term",
+          "audioTip": "Âm 'u' mở miệng rộng, đọc như 'á'. Âm G cuối rung nhẹ dây thanh."
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "I'm implementing + [feature/function]",
+          "explanation": "Mô tả tính năng đang triển khai. Dùng thì hiện tại tiếp diễn vì đang làm.",
+          "examples": [
+            "I'm implementing the login feature.",
+            "I'm implementing the payment API.",
+            "I'm implementing the search function."
+          ]
+        },
+        {
+          "pattern": "I need to debug + [issue/problem]",
+          "explanation": "Nói về lỗi cần sửa. 'I need to' = tôi cần (nhẹ nhàng, chuyên nghiệp).",
+          "examples": [
+            "I need to debug the login error.",
+            "I need to debug this API timeout issue.",
+            "I need to debug the database connection problem."
+          ]
+        },
+        {
+          "pattern": "I'll refactor + [code/module] + to make it + [better/cleaner]",
+          "explanation": "Nói về việc cải thiện code. 'to make it' = để cho nó (mục đích).",
+          "examples": [
+            "I'll refactor this controller to make it cleaner.",
+            "I'll refactor the database queries to make them faster.",
+            "I'll refactor the auth module to make it more secure."
+          ]
+        },
+        {
+          "pattern": "Let me commit and push + [my changes/the code]",
+          "explanation": "Xin phép lưu và đẩy code. 'Let me' = để tôi (lịch sự, thường dùng trong team).",
+          "examples": [
+            "Let me commit and push my changes.",
+            "Let me commit and push the fix.",
+            "Let me commit and push before the meeting."
+          ]
+        },
+        {
+          "pattern": "I created a PR for + [feature/fix]",
+          "explanation": "Báo cáo đã tạo pull request. Dùng quá khứ 'created' vì đã làm xong.",
+          "examples": [
+            "I created a PR for the login feature.",
+            "I created a PR for the bug fix.",
+            "I created a PR for the refactoring changes."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "My Coding Day",
+        "text": "Today, I'm implementing the user authentication feature. First, I need to create a new branch for this task. I'll write the login API and the registration endpoint. After that, I need to debug some issues with the session handling. When everything works, I'll refactor the old auth code to make it cleaner. Then I'll commit and push my changes. Finally, I'll create a PR for the team to review.",
+        "note": "Thay thế tên feature, API bằng công việc thật của bạn hôm nay."
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Điền từ còn thiếu vào chỗ trống",
+          "items": [
+            {
+              "sentence": "I'm _______ the search feature.",
+              "answer": "implementing",
+              "hint": "triển khai"
+            },
+            {
+              "sentence": "I need to _______ the payment error.",
+              "answer": "debug",
+              "hint": "sửa lỗi"
+            },
+            {
+              "sentence": "I'll _______ this code to make it cleaner.",
+              "answer": "refactor",
+              "hint": "tái cấu trúc"
+            },
+            {
+              "sentence": "Let me _______ and _______ my changes.",
+              "answer": "commit, push",
+              "hint": "lưu + đẩy lên"
+            },
+            {
+              "sentence": "I created a _______ for the new feature.",
+              "answer": "pull request",
+              "hint": "PR"
+            },
+            {
+              "sentence": "I'm working on a new _______.",
+              "answer": "branch",
+              "hint": "nhánh code"
+            }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Viết về coding tasks THẬT của bạn hôm nay",
+          "items": [
+            {
+              "sentence": "Today, I'm implementing _______.",
+              "answer": "",
+              "hint": "feature đang làm"
+            },
+            {
+              "sentence": "First, I need to _______.",
+              "answer": "",
+              "hint": "việc cần làm đầu tiên"
+            },
+            {
+              "sentence": "I also need to debug _______.",
+              "answer": "",
+              "hint": "lỗi cần sửa"
+            },
+            {
+              "sentence": "After that, I'll refactor _______.",
+              "answer": "",
+              "hint": "code cần cải thiện"
+            },
+            {
+              "sentence": "Then I'll commit and push _______.",
+              "answer": "",
+              "hint": "thay đổi gì"
+            },
+            {
+              "sentence": "Finally, I'll create a PR for _______.",
+              "answer": "",
+              "hint": "feature/fix gì"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Tech lead hỏi về coding tasks",
+          "items": [
+            {
+              "scenario": "Tech lead asking about coding tasks",
+              "prompt": "Roleplay as my tech lead asking about my coding tasks today. Ask me: 'What are you working on today?' and 'Can you describe what you need to do step by step?' I will answer in English describing my coding tasks. After I finish, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Âm cuối G, CH, SH",
+        "description": "Nhiều từ hôm nay có âm cuối đặc biệt. Đọc rõ ràng, không nuốt!",
+        "drills": [
+          "implementT → implementT → implementT",
+          "debugG → debugG → debugG",
+          "branCH → branCH → branCH",
+          "puSH → puSH → puSH"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as my tech lead asking about my coding tasks today. Ask me: 'What are you working on today?' and 'Can you describe what you need to do step by step?' I will answer in English describing my coding tasks. After I finish, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+    },
+    {
+      "id": "w02d02",
+      "day": 2,
+      "title": "Code Review & Testing",
+      "description": "Nói về quy trình review code và testing",
+      "duration": 30,
+      "warmup": {
+        "instruction": "Nói to 5 câu này (không nhìn bài) để ôn Day 1:",
+        "sentences": [
+          "I'm implementing the login feature.",
+          "I need to debug the API error.",
+          "I'll refactor this code to make it cleaner.",
+          "Let me commit and push my changes.",
+          "I created a PR for the bug fix."
+        ],
+        "pronunciationNotes": []
+      },
+      "vocabulary": [
+        {
+          "word": "review",
+          "ipa": "/rɪˈvjuː/",
+          "pronunciationVi": "ri-VIU",
+          "meaning": "Xem xét, đánh giá (code review)",
+          "example": "Can you review my PR?",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (VIU). Khác với 'revise' (ri-VAI-z = sửa đổi). Review = xem lại."
+        },
+        {
+          "word": "comment",
+          "ipa": "/ˈkɑːment/",
+          "pronunciationVi": "COM-men",
+          "meaning": "Bình luận, ghi chú (trên code)",
+          "example": "I left a comment on line 42.",
+          "category": "action",
+          "audioTip": "Nhấn âm 1 (COM). Âm T cuối đọc nhẹ. Quá khứ: 'commented' = COM-men-TẾD (thêm âm tiết)."
+        },
+        {
+          "word": "approve",
+          "ipa": "/əˈpruːv/",
+          "pronunciationVi": "ơ-PRUV",
+          "meaning": "Chấp thuận, duyệt (PR)",
+          "example": "I approved your PR. Looks good!",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (PRUV). Âm V cuối rung dây thanh. Đặt răng trên lên môi dưới."
+        },
+        {
+          "word": "reject",
+          "ipa": "/rɪˈdʒekt/",
+          "pronunciationVi": "ri-DZHÉC-T",
+          "meaning": "Từ chối, không duyệt (PR)",
+          "example": "I rejected the PR. Please check my comments.",
+          "category": "action",
+          "audioTip": "Động từ nhấn âm 2 (DZHÉC). Âm T cuối phải đọc! Danh từ nhấn âm 1 (RE-ject)."
+        },
+        {
+          "word": "test",
+          "ipa": "/test/",
+          "pronunciationVi": "TEST",
+          "meaning": "Kiểm thử (chạy test, viết test)",
+          "example": "I need to write tests for this feature.",
+          "category": "action",
+          "audioTip": "Âm T cuối đọc rõ. Quá khứ: 'tested' = TES-TẾD (thêm âm tiết vì gốc kết thúc bằng T)."
+        },
+        {
+          "word": "pass",
+          "ipa": "/pæs/",
+          "pronunciationVi": "PAS",
+          "meaning": "Đạt, qua (test pass)",
+          "example": "All tests pass. We can merge.",
+          "category": "tech-term",
+          "audioTip": "Âm 'a' mở rộng miệng. Âm S cuối kéo dài. Quá khứ: 'passed' = PAS-T (âm T, không thêm âm tiết)."
+        },
+        {
+          "word": "fail",
+          "ipa": "/feɪl/",
+          "pronunciationVi": "PHÊI-ồ",
+          "meaning": "Thất bại, không qua (test fail)",
+          "example": "3 tests fail. I need to fix them.",
+          "category": "tech-term",
+          "audioTip": "Âm 'ai' kéo dài. Âm L cuối - đầu lưỡi chạm vòm miệng. Quá khứ: 'failed' = PHÊI-ồD."
+        },
+        {
+          "word": "coverage",
+          "ipa": "/ˈkʌvərɪdʒ/",
+          "pronunciationVi": "CÁ-vơ-rịch",
+          "meaning": "Độ phủ (test coverage %)",
+          "example": "The test coverage is 85%.",
+          "category": "tech-term",
+          "audioTip": "3 âm tiết, nhấn âm 1 (CÁ). Âm cuối '-ridge' đọc nhẹ. Thường đi với 'test coverage'."
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "Can you review + my PR / this code?",
+          "explanation": "Nhờ ai review code. 'Can you' = bạn có thể (lịch sự, thường dùng trong team).",
+          "examples": [
+            "Can you review my PR?",
+            "Can you review this code when you have time?",
+            "Can you review the changes I made?"
+          ]
+        },
+        {
+          "pattern": "I left a comment on + line [X] / the [function]",
+          "explanation": "Báo đã comment trên code. 'Left' = quá khứ của 'leave' (để lại).",
+          "examples": [
+            "I left a comment on line 42.",
+            "I left a comment on the authentication function.",
+            "I left some comments on your PR."
+          ]
+        },
+        {
+          "pattern": "All tests pass / [X] tests fail",
+          "explanation": "Báo cáo kết quả test. Số nhiều: tests pass/fail (không thêm s vào động từ).",
+          "examples": [
+            "All tests pass. We're good to merge.",
+            "3 tests fail. I need to fix them first.",
+            "Most tests pass, but 1 integration test fails."
+          ]
+        },
+        {
+          "pattern": "The test coverage is + [X]%",
+          "explanation": "Báo cáo độ phủ test. Thường mong muốn > 80%.",
+          "examples": [
+            "The test coverage is 85%.",
+            "The test coverage is low. We need more tests.",
+            "The test coverage increased to 90%."
+          ]
+        },
+        {
+          "pattern": "I approved / rejected + your PR",
+          "explanation": "Báo đã duyệt hoặc từ chối PR. Dùng quá khứ vì đã thực hiện xong.",
+          "examples": [
+            "I approved your PR. Looks good!",
+            "I rejected your PR. Please check my comments.",
+            "I approved the PR after the fix."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "Code Review Process",
+        "text": "I finished the login feature yesterday. I created a pull request and asked my colleague to review it. He reviewed my code and left some comments. He commented on line 42 about error handling. I fixed the issues and all tests pass now. The test coverage is 80%. He approved my PR, so I merged it to the main branch.",
+        "note": "Thay thế tên feature, tên đồng nghiệp, số liệu bằng thông tin thật của bạn."
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Điền từ còn thiếu vào chỗ trống",
+          "items": [
+            {
+              "sentence": "Can you _______ my PR?",
+              "answer": "review",
+              "hint": "xem xét"
+            },
+            {
+              "sentence": "I left a _______ on line 15.",
+              "answer": "comment",
+              "hint": "bình luận"
+            },
+            {
+              "sentence": "All tests _______. We can merge.",
+              "answer": "pass",
+              "hint": "đạt"
+            },
+            {
+              "sentence": "2 tests _______. I need to fix them.",
+              "answer": "fail",
+              "hint": "thất bại"
+            },
+            {
+              "sentence": "I _______ your PR. Looks good!",
+              "answer": "approved",
+              "hint": "chấp thuận"
+            },
+            {
+              "sentence": "The test _______ is 90%.",
+              "answer": "coverage",
+              "hint": "độ phủ"
+            }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Viết về code review THẬT gần nhất của bạn",
+          "items": [
+            {
+              "sentence": "I finished _______ (feature gì).",
+              "answer": "",
+              "hint": "feature đã hoàn thành"
+            },
+            {
+              "sentence": "I created a PR and asked _______ to review it.",
+              "answer": "",
+              "hint": "tên đồng nghiệp"
+            },
+            {
+              "sentence": "He/She reviewed my code and _______.",
+              "answer": "",
+              "hint": "approved/left comments"
+            },
+            {
+              "sentence": "I fixed _______.",
+              "answer": "",
+              "hint": "vấn đề đã sửa"
+            },
+            {
+              "sentence": "All tests _______ now.",
+              "answer": "",
+              "hint": "pass/fail"
+            },
+            {
+              "sentence": "The test coverage is about _______.",
+              "answer": "",
+              "hint": "phần trăm"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Đồng nghiệp review code của bạn",
+          "items": [
+            {
+              "scenario": "Colleague doing code review",
+              "prompt": "Roleplay as my colleague doing a code review of my PR. Ask me questions like: 'Can you explain what this PR does?' and 'Why did you change this function?' Then give me feedback: approve or reject with comments. I will respond in English. After the roleplay, correct my 2-3 main mistakes. Explain corrections in Vietnamese."
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Đuôi -ed (quá khứ) - 3 cách phát âm",
+        "description": "/ɪd/ sau t,d (commentED, rejectED). /d/ sau nguyên âm (reviewED, approvED). /t/ sau phụ âm không rung (passED).",
+        "drills": [
+          "reviewED → reviewED → reviewED (ri-VIUD)",
+          "commentED → commentED → commentED (COM-men-TẾD)",
+          "approvED → approvED → approvED (ơ-PRUVD)",
+          "rejectED → rejectED → rejectED (ri-DZHÉC-TẾD)"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as my colleague doing a code review of my PR. Ask me questions like: 'Can you explain what this PR does?' and 'Why did you change this function?' Then give me feedback: approve or reject with comments. I will respond in English. After the roleplay, correct my 2-3 main mistakes. Explain corrections in Vietnamese."
+    },
+    {
+      "id": "w02d03",
+      "day": 3,
+      "title": "Tools & Environment",
+      "description": "Nói về dev tools, IDE, git commands bằng tiếng Anh",
+      "duration": 30,
+      "warmup": {
+        "instruction": "Trả lời nhanh (nói to) để ôn Day 1+2:",
+        "sentences": [
+          "Q: What are you implementing? → A: I'm implementing ___.",
+          "Q: Did you review the PR? → A: Yes, I reviewed it and ___.",
+          "Q: Do all tests pass? → A: Yes, all tests pass / No, ___ tests fail."
+        ],
+        "pronunciationNotes": [
+          {
+            "word": "implementing",
+            "ipa": "/ˈɪmplɪmentɪŋ/",
+            "tip": "IM-plơ-men-ting"
+          },
+          {
+            "word": "reviewed",
+            "ipa": "/rɪˈvjuːd/",
+            "tip": "ri-VIUD"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "repository",
+          "ipa": "/rɪˈpɑːzɪtɔːri/",
+          "pronunciationVi": "ri-PO-zi-to-ri",
+          "meaning": "Kho chứa code (git repo)",
+          "example": "I cloned the repository from GitHub.",
+          "category": "tech-term",
+          "audioTip": "5 âm tiết, nhấn âm 2 (PO). Viết tắt 'repo' đọc là RI-po. Người Việt hay đọc sai trọng âm."
+        },
+        {
+          "word": "terminal",
+          "ipa": "/ˈtɜːrmɪnl/",
+          "pronunciationVi": "TƠ-mi-nồ",
+          "meaning": "Cửa sổ dòng lệnh (command line)",
+          "example": "Open the terminal and type the command.",
+          "category": "tech-term",
+          "audioTip": "Nhấn âm 1 (TƠ). Âm L cuối đọc nhẹ. 3 âm tiết, không phải 'tẹc-mi-nồ'."
+        },
+        {
+          "word": "command",
+          "ipa": "/kəˈmænd/",
+          "pronunciationVi": "cơ-MEN-D",
+          "meaning": "Lệnh (gõ trong terminal)",
+          "example": "Run this command to start the server.",
+          "category": "tech-term",
+          "audioTip": "Nhấn âm 2 (MEN). Âm D cuối đọc rõ. Âm 'a' mở rộng miệng."
+        },
+        {
+          "word": "run",
+          "ipa": "/rʌn/",
+          "pronunciationVi": "RÁN",
+          "meaning": "Chạy (lệnh, chương trình, test)",
+          "example": "I need to run the migration command.",
+          "category": "action",
+          "audioTip": "Âm 'u' mở miệng rộng, đọc như 'á'. Âm N cuối đọc rõ. Ngắn gọn: RÁN."
+        },
+        {
+          "word": "install",
+          "ipa": "/ɪnˈstɔːl/",
+          "pronunciationVi": "in-STOL",
+          "meaning": "Cài đặt (phần mềm, package, dependency)",
+          "example": "I need to install the new dependency.",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (STOL). Âm L cuối - đầu lưỡi chạm vòm miệng. Không phải 'in-sTON'."
+        },
+        {
+          "word": "configure",
+          "ipa": "/kənˈfɪɡjər/",
+          "pronunciationVi": "cơn-PHIG-yơ",
+          "meaning": "Cấu hình (settings, environment variables)",
+          "example": "Let me configure the database connection.",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (PHIG). Âm 'g' đọc nhẹ, nối liền với 'yơ'. Danh từ: 'configuration'."
+        },
+        {
+          "word": "environment",
+          "ipa": "/ɪnˈvaɪrənmənt/",
+          "pronunciationVi": "in-VAI-rần-mần",
+          "meaning": "Môi trường (dev, staging, production)",
+          "example": "The dev environment is set up.",
+          "category": "tech-term",
+          "audioTip": "Nhấn âm 2 (VAI). Âm T cuối đọc nhẹ. Từ dài 4 âm tiết, tập đọc chậm trước."
+        },
+        {
+          "word": "version",
+          "ipa": "/ˈvɜːrʒən/",
+          "pronunciationVi": "VƠ-zhần",
+          "meaning": "Phiên bản (PHP 8, Node 18, v2.0...)",
+          "example": "Which version of PHP are you using?",
+          "category": "tech-term",
+          "audioTip": "Nhấn âm 1 (VƠ). Âm 'si' đọc là 'zhần' (như 'j' trong tiếng Pháp). Không phải 'vơ-sần'."
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "I need to run + [command/script]",
+          "explanation": "Nói về lệnh cần chạy. 'Run' dùng cho cả command, script, và program.",
+          "examples": [
+            "I need to run the migration command.",
+            "I need to run 'npm install' first.",
+            "I need to run the test suite."
+          ]
+        },
+        {
+          "pattern": "Let me configure + [setting/tool]",
+          "explanation": "Xin phép cấu hình. 'Let me' = để tôi (lịch sự).",
+          "examples": [
+            "Let me configure the database connection.",
+            "Let me configure the environment variables.",
+            "Let me configure the CI/CD pipeline."
+          ]
+        },
+        {
+          "pattern": "The environment is set up / not set up yet",
+          "explanation": "Báo cáo trạng thái môi trường. 'Set up' = đã cài đặt xong.",
+          "examples": [
+            "The dev environment is set up. We can start coding.",
+            "The staging environment is not set up yet.",
+            "The production environment is ready for deployment."
+          ]
+        },
+        {
+          "pattern": "Which version are you using? / I'm using + [version]",
+          "explanation": "Hỏi/trả lời về phiên bản. Rất hay dùng khi debug hoặc setup.",
+          "examples": [
+            "Which version of PHP are you using?",
+            "I'm using PHP 8.2 and Laravel 10.",
+            "I'm using Node 18 with the latest npm."
+          ]
+        },
+        {
+          "pattern": "I'll install + [package/dependency]",
+          "explanation": "Nói về việc cài đặt. 'Install' dùng cho package, tool, software.",
+          "examples": [
+            "I'll install the new dependency.",
+            "I need to install Redis on the server.",
+            "I'll install the latest version of Docker."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "Setting Up My Environment",
+        "text": "First, I clone the repository from GitHub. I open the terminal and run 'composer install' to install dependencies. Then I configure the environment variables in the .env file. I need to set up the database connection and API keys. After that, I run the migration command to create the database tables. I'm using PHP 8.2 and Laravel 10 for this project. The development environment is ready. I can start coding now.",
+        "note": "Thay thế tên tool, ngôn ngữ, commands bằng tools thật bạn đang dùng."
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Điền từ còn thiếu vào chỗ trống",
+          "items": [
+            {
+              "sentence": "I cloned the _______ from GitHub.",
+              "answer": "repository",
+              "hint": "kho code"
+            },
+            {
+              "sentence": "Open the _______ and type the command.",
+              "answer": "terminal",
+              "hint": "cửa sổ dòng lệnh"
+            },
+            {
+              "sentence": "_______ 'npm install' first.",
+              "answer": "Run",
+              "hint": "chạy"
+            },
+            {
+              "sentence": "I need to _______ the database connection.",
+              "answer": "configure",
+              "hint": "cấu hình"
+            },
+            {
+              "sentence": "Which _______ of Node are you using?",
+              "answer": "version",
+              "hint": "phiên bản"
+            },
+            {
+              "sentence": "The dev _______ is set up.",
+              "answer": "environment",
+              "hint": "môi trường"
+            }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Viết về tools & environment THẬT của bạn",
+          "items": [
+            {
+              "sentence": "I use _______ as my code editor.",
+              "answer": "",
+              "hint": "IDE/editor"
+            },
+            {
+              "sentence": "I'm using _______ version _______.",
+              "answer": "",
+              "hint": "ngôn ngữ + phiên bản"
+            },
+            {
+              "sentence": "My main framework is _______.",
+              "answer": "",
+              "hint": "framework"
+            },
+            {
+              "sentence": "I use _______ for version control.",
+              "answer": "",
+              "hint": "git tool"
+            },
+            {
+              "sentence": "The project repository is on _______.",
+              "answer": "",
+              "hint": "GitHub/GitLab"
+            },
+            {
+              "sentence": "I also use _______ and _______.",
+              "answer": "",
+              "hint": "other tools"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Hướng dẫn thành viên mới setup môi trường",
+          "items": [
+            {
+              "scenario": "Helping new team member set up environment",
+              "prompt": "Roleplay as a new team member who just joined. Ask me to help you set up the development environment. Ask questions like: 'What tools do I need to install?' and 'How do I configure the project?' I will give you instructions in English. After the roleplay, correct my 2-3 main mistakes. Explain corrections in Vietnamese."
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Từ dài 4-5 âm tiết",
+        "description": "Nhiều từ tech hôm nay có nhiều âm tiết. Đọc chậm trước, nhanh dần.",
+        "drills": [
+          "rePOsitory → rePOsitory → rePOsitory",
+          "enVAIronment → enVAIronment → enVAIronment",
+          "conFIGure → conFIGure → conFIGure",
+          "TERminal → TERminal → TERminal"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as a new team member who just joined. Ask me to help you set up the development environment. Ask questions like: 'What tools do I need to install?' and 'How do I configure the project?' I will give you instructions in English. After the roleplay, correct my 2-3 main mistakes. Explain corrections in Vietnamese."
+    },
+    {
+      "id": "w02d04",
+      "day": 4,
+      "title": "Reporting Status",
+      "description": "Báo cáo tiến độ công việc - yesterday, today, tomorrow (standup format)",
+      "duration": 30,
+      "warmup": {
+        "instruction": "30-second challenge! Nói không nhìn bài (ôn Day 1-3):",
+        "sentences": [
+          "I'm implementing the search feature.",
+          "I need to run the test command in the terminal.",
+          "I configured the environment variables.",
+          "Can you review my PR?"
+        ],
+        "pronunciationNotes": [
+          {
+            "word": "configured",
+            "ipa": "/kənˈfɪɡjərd/",
+            "tip": "cơn-PHIG-yơ-D"
+          },
+          {
+            "word": "environment",
+            "ipa": "/ɪnˈvaɪrənmənt/",
+            "tip": "in-VAI-rần-mần"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "yesterday",
+          "ipa": "/ˈjestərdeɪ/",
+          "pronunciationVi": "YES-tơ-đêi",
+          "meaning": "Hôm qua",
+          "example": "Yesterday, I finished the login API.",
+          "category": "time",
+          "audioTip": "Nhấn âm 1 (YES). Âm 'y' đọc như 'i' trong tiếng Việt. Đừng đọc 'yes-tơ-đây'."
+        },
+        {
+          "word": "today",
+          "ipa": "/təˈdeɪ/",
+          "pronunciationVi": "tơ-ĐÊI",
+          "meaning": "Hôm nay",
+          "example": "Today, I'm working on the payment feature.",
+          "category": "time",
+          "audioTip": "Nhấn âm 2 (ĐÊI). Âm 'to' đọc nhẹ, nhanh. Nối liền: tơ-ĐÊI."
+        },
+        {
+          "word": "tomorrow",
+          "ipa": "/təˈmɑːroʊ/",
+          "pronunciationVi": "tơ-MO-rô",
+          "meaning": "Ngày mai",
+          "example": "Tomorrow, I'll start the notification module.",
+          "category": "time",
+          "audioTip": "Nhấn âm 2 (MO). Âm 'to' đọc nhẹ. Âm 'rrow' đọc như 'rô'. 3 âm tiết."
+        },
+        {
+          "word": "done",
+          "ipa": "/dʌn/",
+          "pronunciationVi": "ĐÁN",
+          "meaning": "Xong, hoàn thành",
+          "example": "The task is done. I'll move to the next one.",
+          "category": "general",
+          "audioTip": "Âm 'u' mở miệng rộng, đọc như 'á'. Âm N cuối đọc rõ. Ngắn gọn: ĐÁN."
+        },
+        {
+          "word": "pending",
+          "ipa": "/ˈpendɪŋ/",
+          "pronunciationVi": "PEN-đing",
+          "meaning": "Đang chờ xử lý",
+          "example": "The PR is still pending review.",
+          "category": "project",
+          "audioTip": "Nhấn âm 1 (PEN). Âm 'ng' cuối giống 'ng' trong tiếng Việt. Dùng cho task, PR, approval."
+        },
+        {
+          "word": "blocked",
+          "ipa": "/blɑːkt/",
+          "pronunciationVi": "BLÓC-T",
+          "meaning": "Bị chặn, không thể tiếp tục",
+          "example": "I'm blocked. I need the design from the UI team.",
+          "category": "project",
+          "audioTip": "Cụm 'bl' đọc liền. Âm 'o' ngắn, mở miệng rộng. Âm T cuối đọc nhẹ."
+        },
+        {
+          "word": "priority",
+          "ipa": "/praɪˈɒrəti/",
+          "pronunciationVi": "prai-O-rơ-ti",
+          "meaning": "Mức ưu tiên (high/medium/low)",
+          "example": "This bug has high priority.",
+          "category": "project",
+          "audioTip": "Nhấn âm 2 (O). Người Việt hay nhấn sai âm 1. Đọc: prai-O-rơ-ti, 4 âm tiết."
+        },
+        {
+          "word": "update",
+          "ipa": "/ˌʌpˈdeɪt/",
+          "pronunciationVi": "ấp-ĐÊIT",
+          "meaning": "Cập nhật (tình hình, trạng thái)",
+          "example": "Here's my update for today.",
+          "category": "meeting",
+          "audioTip": "Danh từ: ÁP-đêi-t (nhấn âm 1). Động từ: ấp-ĐÊIT (nhấn âm 2). Cả hai đều phổ biến."
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "Yesterday, I finished / completed + [task]",
+          "explanation": "Báo cáo việc đã xong (quá khứ). Dùng 'finished' hoặc 'completed'.",
+          "examples": [
+            "Yesterday, I finished the login API.",
+            "Yesterday, I completed the database migration.",
+            "Yesterday, I fixed 3 bugs from QA."
+          ]
+        },
+        {
+          "pattern": "Today, I'm working on + [task]",
+          "explanation": "Báo cáo việc đang làm (hiện tại tiếp diễn). Dùng 'I'm working on'.",
+          "examples": [
+            "Today, I'm working on the payment feature.",
+            "Today, I'm working on fixing the bug from QA.",
+            "Today, I'm working on writing tests."
+          ]
+        },
+        {
+          "pattern": "Tomorrow, I'll start / continue + [task]",
+          "explanation": "Báo cáo kế hoạch ngày mai (tương lai). Dùng 'I'll' = I will.",
+          "examples": [
+            "Tomorrow, I'll start the notification module.",
+            "Tomorrow, I'll continue testing the API.",
+            "Tomorrow, I'll finish the remaining tests."
+          ]
+        },
+        {
+          "pattern": "This task is blocked by + [reason]",
+          "explanation": "Báo cáo bị chặn. 'Blocked by' = bị chặn bởi (nguyên nhân).",
+          "examples": [
+            "This task is blocked by the API from the third party.",
+            "I'm blocked. I need the design from the UI team.",
+            "This is blocked by a dependency that's not ready."
+          ]
+        },
+        {
+          "pattern": "The priority is + high / medium / low",
+          "explanation": "Báo mức ưu tiên. 3 mức: high (cao), medium (trung bình), low (thấp).",
+          "examples": [
+            "The priority is high. We need to finish it this week.",
+            "This bug has low priority. I'll fix it next sprint.",
+            "The priority is medium. It can wait until tomorrow."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "My Daily Standup",
+        "text": "Here's my update for today. Yesterday, I finished the user authentication API. I also reviewed two pull requests from my teammates. All tests pass and the code is merged. Today, I'm working on the password reset feature. I need to implement the email sending function. This is a high priority task. Tomorrow, I'll continue testing the password reset flow. I have one blocker: I'm waiting for the email service API key. That's my update. Any questions?",
+        "note": "Thay thế task, feature bằng công việc thật của bạn. Đây là format standup chuẩn."
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Điền từ còn thiếu vào chỗ trống",
+          "items": [
+            {
+              "sentence": "_______, I finished the search feature.",
+              "answer": "Yesterday",
+              "hint": "hôm qua"
+            },
+            {
+              "sentence": "_______, I'm working on the API.",
+              "answer": "Today",
+              "hint": "hôm nay"
+            },
+            {
+              "sentence": "_______, I'll start testing.",
+              "answer": "Tomorrow",
+              "hint": "ngày mai"
+            },
+            {
+              "sentence": "The task is _______. I can't continue.",
+              "answer": "blocked",
+              "hint": "bị chặn"
+            },
+            {
+              "sentence": "This is a _______ task.",
+              "answer": "pending",
+              "hint": "chờ xử lý"
+            },
+            {
+              "sentence": "The _______ is high. We need it this week.",
+              "answer": "priority",
+              "hint": "mức ưu tiên"
+            }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Viết standup report THẬT của bạn hôm nay",
+          "items": [
+            {
+              "sentence": "Here's my update for today.",
+              "answer": "",
+              "hint": ""
+            },
+            {
+              "sentence": "Yesterday, I finished _______.",
+              "answer": "",
+              "hint": "việc đã xong hôm qua"
+            },
+            {
+              "sentence": "I also _______.",
+              "answer": "",
+              "hint": "việc khác đã làm"
+            },
+            {
+              "sentence": "Today, I'm working on _______.",
+              "answer": "",
+              "hint": "việc đang làm hôm nay"
+            },
+            {
+              "sentence": "The priority is _______.",
+              "answer": "",
+              "hint": "high/medium/low"
+            },
+            {
+              "sentence": "Tomorrow, I'll _______.",
+              "answer": "",
+              "hint": "kế hoạch ngày mai"
+            },
+            {
+              "sentence": "Blocker: _______.",
+              "answer": "",
+              "hint": "blocker hoặc 'No blockers'"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Standup meeting với tech lead",
+          "items": [
+            {
+              "scenario": "Daily standup meeting",
+              "prompt": "Roleplay as my tech lead running a daily standup meeting. Say: 'Good morning! Let's start the standup. Viet, what's your update?' I will give my standup report in English (yesterday/today/tomorrow format). Ask me follow-up questions like: 'What's the priority of that task?' and 'Are you blocked by anything?' After the standup, correct my 2-3 main mistakes. Explain corrections in Vietnamese."
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Trọng âm từ dài + 3 thì cơ bản",
+        "description": "Luyện trọng âm: YESterday, toMOrrow, priORity. Luyện 3 thì: I finishED / I'm workING / I'll START.",
+        "drills": [
+          "YESterday → YESterday → YESterday",
+          "toMOrrow → toMOrrow → toMOrrow",
+          "priORity → priORity → priORity",
+          "I finishED / I'm workING / I'll START"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as my tech lead running a daily standup meeting. Say: 'Good morning! Let's start the standup. Viet, what's your update?' I will give my standup report in English (yesterday/today/tomorrow format). Ask me follow-up questions like: 'What's the priority of that task?' and 'Are you blocked by anything?' After the standup, correct my 2-3 main mistakes. Explain corrections in Vietnamese."
+    },
+    {
+      "id": "w02d05",
+      "day": 5,
+      "title": "Review & Practice",
+      "description": "Ôn tập tất cả Day 1-4, luyện nói liền mạch bài standup report",
+      "duration": 30,
+      "isReview": true,
+      "warmup": {
+        "instruction": "Ôn nhanh: Đọc nghĩa tiếng Việt, nói từ tiếng Anh (không nhìn bài)",
+        "sentences": [],
+        "pronunciationNotes": []
+      },
+      "vocabulary": [],
+      "reviewQuiz": {
+        "instruction": "Đọc nghĩa tiếng Việt, trả lời bằng tiếng Anh. Không nhìn bài!",
+        "items": [
+          {
+            "meaningVi": "Triển khai code",
+            "answer": "implement",
+            "day": 1
+          },
+          {
+            "meaningVi": "Sửa lỗi",
+            "answer": "debug",
+            "day": 1
+          },
+          {
+            "meaningVi": "Tái cấu trúc code",
+            "answer": "refactor",
+            "day": 1
+          },
+          {
+            "meaningVi": "Lưu thay đổi vào git",
+            "answer": "commit",
+            "day": 1
+          },
+          {
+            "meaningVi": "Đẩy code lên server",
+            "answer": "push",
+            "day": 1
+          },
+          {
+            "meaningVi": "Yêu cầu merge code",
+            "answer": "pull request",
+            "day": 1
+          },
+          {
+            "meaningVi": "Nhánh code",
+            "answer": "branch",
+            "day": 1
+          },
+          {
+            "meaningVi": "Lỗi phần mềm",
+            "answer": "bug",
+            "day": 1
+          },
+          {
+            "meaningVi": "Xem xét code",
+            "answer": "review",
+            "day": 2
+          },
+          {
+            "meaningVi": "Bình luận trên code",
+            "answer": "comment",
+            "day": 2
+          },
+          {
+            "meaningVi": "Chấp thuận, duyệt",
+            "answer": "approve",
+            "day": 2
+          },
+          {
+            "meaningVi": "Từ chối",
+            "answer": "reject",
+            "day": 2
+          },
+          {
+            "meaningVi": "Kiểm thử",
+            "answer": "test",
+            "day": 2
+          },
+          {
+            "meaningVi": "Đạt, qua",
+            "answer": "pass",
+            "day": 2
+          },
+          {
+            "meaningVi": "Thất bại",
+            "answer": "fail",
+            "day": 2
+          },
+          {
+            "meaningVi": "Độ phủ test",
+            "answer": "coverage",
+            "day": 2
+          },
+          {
+            "meaningVi": "Kho chứa code",
+            "answer": "repository",
+            "day": 3
+          },
+          {
+            "meaningVi": "Cửa sổ dòng lệnh",
+            "answer": "terminal",
+            "day": 3
+          },
+          {
+            "meaningVi": "Lệnh",
+            "answer": "command",
+            "day": 3
+          },
+          {
+            "meaningVi": "Chạy lệnh",
+            "answer": "run",
+            "day": 3
+          },
+          {
+            "meaningVi": "Cài đặt",
+            "answer": "install",
+            "day": 3
+          },
+          {
+            "meaningVi": "Cấu hình",
+            "answer": "configure",
+            "day": 3
+          },
+          {
+            "meaningVi": "Môi trường",
+            "answer": "environment",
+            "day": 3
+          },
+          {
+            "meaningVi": "Phiên bản",
+            "answer": "version",
+            "day": 3
+          },
+          {
+            "meaningVi": "Hôm qua",
+            "answer": "yesterday",
+            "day": 4
+          },
+          {
+            "meaningVi": "Hôm nay",
+            "answer": "today",
+            "day": 4
+          },
+          {
+            "meaningVi": "Ngày mai",
+            "answer": "tomorrow",
+            "day": 4
+          },
+          {
+            "meaningVi": "Xong, hoàn thành",
+            "answer": "done",
+            "day": 4
+          },
+          {
+            "meaningVi": "Đang chờ xử lý",
+            "answer": "pending",
+            "day": 4
+          },
+          {
+            "meaningVi": "Bị chặn",
+            "answer": "blocked",
+            "day": 4
+          },
+          {
+            "meaningVi": "Mức ưu tiên",
+            "answer": "priority",
+            "day": 4
+          },
+          {
+            "meaningVi": "Cập nhật",
+            "answer": "update",
+            "day": 4
+          }
+        ]
+      },
+      "patterns": [],
+      "fullParagraphTemplate": {
+        "title": "Bài standup report hoàn chỉnh (Day 1+2+3+4)",
+        "instruction": "Điền thông tin thật, đọc to 3 lần. Sau đó thử nói không nhìn bài trong 60 giây.",
+        "template": [
+          "Good morning everyone. Here's my update.",
+          "",
+          "Yesterday:",
+          "- I finished _______.",
+          "- I also _______.",
+          "- I created a PR for _______ and it was _______ (approved/pending).",
+          "",
+          "Today:",
+          "- I'm working on _______.",
+          "- I need to implement _______.",
+          "- I'll also debug _______.",
+          "- The priority is _______ (high/medium/low).",
+          "",
+          "Tomorrow:",
+          "- I'll continue _______.",
+          "- I'll start _______.",
+          "",
+          "Blockers:",
+          "- _______ (or 'No blockers today.')",
+          "",
+          "I'm using _______ and _______ for this task.",
+          "The test coverage is about _____.",
+          "",
+          "That's my update. Any questions?"
+        ]
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Quick Quiz: Chọn từ đúng để hoàn thành câu",
+          "items": [
+            {
+              "sentence": "I'm _______ the search feature.",
+              "answer": "implementing",
+              "hint": "triển khai"
+            },
+            {
+              "sentence": "I need to _______ the payment error.",
+              "answer": "debug",
+              "hint": "sửa lỗi"
+            },
+            {
+              "sentence": "Can you _______ my PR?",
+              "answer": "review",
+              "hint": "xem xét"
+            },
+            {
+              "sentence": "All tests _______. We can merge.",
+              "answer": "pass",
+              "hint": "đạt"
+            },
+            {
+              "sentence": "I cloned the _______ from GitHub.",
+              "answer": "repository",
+              "hint": "kho code"
+            },
+            {
+              "sentence": "_______ this command in the terminal.",
+              "answer": "Run",
+              "hint": "chạy"
+            },
+            {
+              "sentence": "The dev _______ is set up.",
+              "answer": "environment",
+              "hint": "môi trường"
+            },
+            {
+              "sentence": "_______, I finished the login API.",
+              "answer": "Yesterday",
+              "hint": "hôm qua"
+            },
+            {
+              "sentence": "The task is _______. I can't continue.",
+              "answer": "blocked",
+              "hint": "bị chặn"
+            },
+            {
+              "sentence": "The _______ is high. We need it this week.",
+              "answer": "priority",
+              "hint": "mức ưu tiên"
+            }
+          ]
+        },
+        {
+          "type": "reorder",
+          "instruction": "Sắp xếp các câu thành bài standup report hoàn chỉnh (đánh số thứ tự)",
+          "items": [
+            {
+              "shuffled": [
+                "Tomorrow, I'll continue testing the API.",
+                "Here's my update for today.",
+                "Today, I'm working on the password reset feature.",
+                "No blockers.",
+                "Yesterday, I finished the login API.",
+                "The priority is high.",
+                "That's my update."
+              ],
+              "correctOrder": [
+                "Here's my update for today.",
+                "Yesterday, I finished the login API.",
+                "Today, I'm working on the password reset feature.",
+                "The priority is high.",
+                "Tomorrow, I'll continue testing the API.",
+                "No blockers.",
+                "That's my update."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay tổng hợp: Standup meeting với tech lead và full team",
+          "items": [
+            {
+              "scenario": "Full standup meeting with tech lead",
+              "prompt": "Roleplay as my foreign tech lead running a daily standup meeting with the full team. Follow this flow: 1) Say 'Good morning team! Let's do our standup. Viet, you go first.' 2) Listen to my standup report 3) Ask follow-up: 'What's the priority of that task?' 4) Ask: 'Are you blocked by anything?' 5) Ask: 'Can you review this PR from another teammate?' 6) Say 'Thanks for the update. Let's sync up after the standup.' After the conversation, give me: Score X/10, Top 3 mistakes to fix, 1 thing I did well. Explain everything in Vietnamese."
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Tổng ôn phát âm tuần 3",
+        "description": "Ôn lại tất cả âm khó từ Day 1-4: âm cuối, đuôi -ed, từ dài, trọng âm.",
+        "drills": [
+          "implementT, debugG, branCH, puSH (âm cuối)",
+          "reviewED, commentED, approvED, rejectED (đuôi -ed)",
+          "rePOsitory, enVAIronment, conFIGure (từ dài)",
+          "YESterday, toMOrrow, priORity (trọng âm)"
+        ]
+      },
+      "speakingChallenge": {
+        "title": "Standup in 60 Seconds Challenge",
+        "instruction": "Bấm đồng hồ 60 giây. Nói bài standup report KHÔNG nhìn template. Format: Yesterday / Today / Tomorrow / Blockers. Không cần perfect - cứ nói!",
+        "selfAssessment": [
+          {
+            "milestone": "Nói được Yesterday section?",
+            "points": 1
+          },
+          {
+            "milestone": "Nói được Today section?",
+            "points": 1
+          },
+          {
+            "milestone": "Nói được Tomorrow section?",
+            "points": 1
+          },
+          {
+            "milestone": "Nói được Blockers?",
+            "points": 1
+          },
+          {
+            "milestone": "Nói trong 60 giây?",
+            "points": 2
+          },
+          {
+            "milestone": "Tự tin khi nói?",
+            "points": 1
+          }
+        ]
+      },
+      "weekSummary": {
+        "totalWords": 32,
+        "wordsByDay": {
+          "day1": [
+            "implement",
+            "debug",
+            "refactor",
+            "commit",
+            "push",
+            "pull request",
+            "branch",
+            "bug"
+          ],
+          "day2": [
+            "review",
+            "comment",
+            "approve",
+            "reject",
+            "test",
+            "pass",
+            "fail",
+            "coverage"
+          ],
+          "day3": [
+            "repository",
+            "terminal",
+            "command",
+            "run",
+            "install",
+            "configure",
+            "environment",
+            "version"
+          ],
+          "day4": [
+            "yesterday",
+            "today",
+            "tomorrow",
+            "done",
+            "pending",
+            "blocked",
+            "priority",
+            "update"
+          ]
+        },
+        "selfRating": {
+          "categories": [
+            {
+              "name": "Từ vựng - nhớ được bao nhiêu",
+              "maxScore": 10
+            },
+            {
+              "name": "Nói - tự tin khi nói",
+              "maxScore": 10
+            },
+            {
+              "name": "Nghe - hiểu câu hỏi",
+              "maxScore": 10
+            },
+            {
+              "name": "Viết - viết câu đúng",
+              "maxScore": 10
+            }
+          ]
+        },
+        "nextWeekPreview": {
+          "week": 4,
+          "topic": "Numbers, Time & Dates",
+          "preview": [
+            "Số liệu: 'The API handles 1,000 requests per second'",
+            "Thời gian: 'The meeting is at 2 PM'",
+            "Ngày tháng: 'The deadline is March 15th'",
+            "Ước lượng: 'It will take approximately 2 days'"
+          ]
+        }
+      },
+      "roleplayPrompt": "Roleplay as my foreign tech lead running a daily standup meeting with the full team. Follow this flow: 1) Say 'Good morning team! Let's do our standup. Viet, you go first.' 2) Listen to my standup report 3) Ask follow-up: 'What's the priority of that task?' 4) Ask: 'Are you blocked by anything?' 5) Ask: 'Can you review this PR from another teammate?' 6) Say 'Thanks for the update. Let's sync up after the standup.' After the conversation, give me: Score X/10, Top 3 mistakes to fix, 1 thing I did well. Explain everything in Vietnamese."
+    }
+  ]
+}

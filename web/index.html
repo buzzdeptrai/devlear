@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevEnglish - Học Tiếng Anh cho Developer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+    <!-- App Styles -->
+    <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="brand-icon">&#60;/&#62;</span>
+            <span class="brand-text">DevEnglish</span>
+        </div>
+        <div class="score-display" id="score-display">
+            <span class="score-icon">&#11088;</span>
+            <span class="score-value" id="score-value">0</span>
+        </div>
+        <div class="nav-links">
+            <button class="nav-link active" data-view="dashboard">
+                <span class="nav-icon">&#127968;</span>
+                <span class="nav-label">Trang chủ</span>
+            </button>
+            <button class="nav-link" data-view="lesson">
+                <span class="nav-icon">&#128218;</span>
+                <span class="nav-label">Bài học</span>
+            </button>
+            <button class="nav-link" data-view="vocabulary">
+                <span class="nav-icon">&#128209;</span>
+                <span class="nav-label">Từ vựng</span>
+            </button>
+            <button class="nav-link" data-view="progress">
+                <span class="nav-icon">&#128200;</span>
+                <span class="nav-label">Tiến độ</span>
+            </button>
+            <button class="nav-link" data-view="listening">
+                <span class="nav-icon">&#127911;</span>
+                <span class="nav-label">Nghe</span>
+            </button>
+        </div>
+        <div class="nav-mobile-toggle" id="mobile-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+        <div class="mobile-nav-menu">
+            <button class="mobile-nav-link active" data-view="dashboard">
+                <span class="nav-icon">&#127968;</span> Trang chủ
+            </button>
+            <button class="mobile-nav-link" data-view="lesson">
+                <span class="nav-icon">&#128218;</span> Bài học
+            </button>
+            <button class="mobile-nav-link" data-view="vocabulary">
+                <span class="nav-icon">&#128209;</span> Từ vựng
+            </button>
+            <button class="mobile-nav-link" data-view="progress">
+                <span class="nav-icon">&#128200;</span> Tiến độ
+            </button>
+            <button class="mobile-nav-link" data-view="listening">
+                <span class="nav-icon">&#127911;</span> Nghe
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+
+        <!-- ===================== DASHBOARD VIEW ===================== -->
+        <section class="view active" id="view-dashboard">
+
+            <!-- Welcome Header -->
+            <div class="welcome-header">
+                <div class="welcome-text">
+                    <h1>Xin chào, <span class="highlight">Việt</span>!</h1>
+                    <p class="date-display" id="current-date"></p>
+                </div>
+                <div class="streak-display" id="streak-display">
+                    <span class="streak-fire">&#128293;</span>
+                    <div class="streak-info">
+                        <span class="streak-count" id="streak-count">0</span>
+                        <span class="streak-label">ngày liên tiếp</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Stats Row -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon stat-icon-words">&#128218;</div>
+                    <div class="stat-value" id="stat-total-words">0</div>
+                    <div class="stat-label">Từ đã học</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon stat-icon-time">&#9200;</div>
+                    <div class="stat-value" id="stat-total-time">0</div>
+                    <div class="stat-label">Phút học</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon stat-icon-lessons">&#9989;</div>
+                    <div class="stat-value" id="stat-lessons-done">0</div>
+                    <div class="stat-label">Bài hoàn thành</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon stat-icon-week">&#128197;</div>
+                    <div class="stat-value" id="stat-current-week">1</div>
+                    <div class="stat-label">Tuần hiện tại</div>
+                </div>
+            </div>
+
+            <!-- SRS Review Prompt -->
+            <div class="srs-prompt-card" id="srs-prompt-card" style="display:none;">
+                <div class="srs-prompt-content">
+                    <span class="srs-prompt-icon">&#129504;</span>
+                    <div class="srs-prompt-text">
+                        <strong id="srs-due-count">0</strong> từ cần ôn hôm nay
+                    </div>
+                </div>
+                <button class="btn-srs-review" id="btn-srs-review">Ôn tập ngay &rarr;</button>
+            </div>
+
+            <!-- Today's Lesson Card -->
+            <div class="today-lesson-card" id="today-lesson-card">
+                <div class="lesson-card-header">
+                    <span class="lesson-badge">Bài học hôm nay</span>
+                    <span class="lesson-duration" id="lesson-duration">30 phút</span>
+                </div>
+                <h2 class="lesson-title" id="today-lesson-title">Đang tải...</h2>
+                <p class="lesson-objective" id="today-lesson-objective"></p>
+                <div class="lesson-meta">
+                    <span class="lesson-week" id="today-lesson-week"></span>
+                    <span class="lesson-day" id="today-lesson-day"></span>
+                </div>
+                <div class="lesson-actions">
+                    <button class="btn-start-lesson" id="btn-start-lesson">
+                    Bắt đầu học
+                    <span class="btn-arrow">&rarr;</span>
+                    </button>
+                    <button class="btn-resume-lesson" id="btn-resume-lesson" style="display:none;">
+                        <span class="resume-icon">&#9654;</span>
+                        <span class="resume-text">
+                            <span class="resume-label">Học tiếp</span>
+                            <span class="resume-detail" id="resume-detail"></span>
+                        </span>
+                        <span class="btn-arrow">&rarr;</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Past Lessons Section -->
+            <div class="past-lessons-card" id="past-lessons-card" style="display:none;">
+                <div class="card-header-row">
+                    <h3 class="card-title">Các bài đã học</h3>
+                </div>
+                <div class="past-lessons-list" id="past-lessons-list">
+                    <!-- Rendered by JS -->
+                </div>
+            </div>
+
+            <!-- Weekly Chart -->
+            <div class="chart-card">
+                <h3 class="card-title">Thời gian học trong tuần</h3>
+                <div class="chart-container">
+                    <canvas id="weekly-chart"></canvas>
+                </div>
+            </div>
+
+            <!-- Recent Vocabulary -->
+            <div class="recent-vocab-card">
+                <div class="card-header-row">
+                    <h3 class="card-title">Từ vựng gần đây</h3>
+                    <button class="btn-see-all" data-view="vocabulary">Xem tất cả &rarr;</button>
+                </div>
+                <div class="recent-vocab-list" id="recent-vocab-list">
+                    <p class="empty-state">Chưa có từ vựng nào. Bắt đầu bài học đầu tiên!</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ===================== LESSON VIEW ===================== -->
+        <section class="view" id="view-lesson">
+
+            <!-- Lesson Header with Timer -->
+            <div class="lesson-header">
+                <div class="lesson-header-info">
+                    <button class="btn-back" id="btn-back-dashboard">
+                        &larr; Trang chủ
+                    </button>
+                    <h2 class="lesson-view-title" id="lesson-view-title">Bài học</h2>
+                </div>
+                <div class="lesson-header-actions">
+                    <button class="btn-pause" id="btn-pause-lesson" title="Tạm dừng và lưu tiến độ">
+                        &#9208; Tạm dừng
+                    </button>
+                    <div class="lesson-timer" id="lesson-timer">
+                        <span class="timer-icon">&#9200;</span>
+                        <span class="timer-value" id="timer-value">00:00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step Progress Bar -->
+            <div class="step-progress">
+                <div class="step-track">
+                    <div class="step-fill" id="step-fill"></div>
+                </div>
+                <div class="step-labels" id="step-labels">
+                    <span class="step-label active" data-step="0">Khởi động</span>
+                    <span class="step-label" data-step="1">Từ vựng</span>
+                    <span class="step-label" data-step="2">Cấu trúc</span>
+                    <span class="step-label" data-step="3">Luyện tập</span>
+                    <span class="step-label" data-step="4">Tổng kết</span>
+                </div>
+            </div>
+
+            <!-- Lesson Step Content -->
+            <div class="lesson-step-content" id="lesson-step-content">
+                <!-- Dynamic content rendered by JS -->
+            </div>
+
+            <!-- Step Navigation -->
+            <div class="step-navigation">
+                <button class="btn-step btn-prev" id="btn-prev-step" disabled>
+                    &larr; Trước
+                </button>
+                <span class="step-indicator" id="step-indicator">1 / 5</span>
+                <button class="btn-step btn-next" id="btn-next-step">
+                    Tiếp theo &rarr;
+                </button>
+            </div>
+
+        </section>
+
+        <!-- ===================== VOCABULARY VIEW ===================== -->
+        <section class="view" id="view-vocabulary">
+
+            <div class="vocab-header">
+                <h2>Từ vựng của tôi</h2>
+                <div class="vocab-stats" id="vocab-stats">
+                    <span class="vocab-stat-item">
+                        <strong id="vocab-total-count">0</strong> tổng từ
+                    </span>
+                </div>
+            </div>
+
+            <!-- Category Stats -->
+            <div class="category-stats" id="category-stats">
+                <!-- Rendered by JS -->
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="vocab-controls">
+                <div class="search-box">
+                    <span class="search-icon">&#128269;</span>
+                    <input type="text"
+                           id="vocab-search"
+                           placeholder="Tìm từ vựng..."
+                           autocomplete="off">
+                </div>
+                <div class="filter-group">
+                    <div class="category-pills" id="category-pills">
+                        <button class="category-pill active" data-category="all">Tất cả</button>
+                        <button class="category-pill" data-category="tech">&#128187; Tech</button>
+                        <button class="category-pill" data-category="meeting">&#129309; Meeting</button>
+                        <button class="category-pill" data-category="email">&#9993;&#65039; Email</button>
+                        <button class="category-pill" data-category="greeting">&#128075; Chào hỏi</button>
+                        <button class="category-pill" data-category="project">&#128203; Dự án</button>
+                    </div>
+                    <select id="filter-status" class="filter-select">
+                        <option value="all">Tất cả trạng thái</option>
+                        <option value="new">Mới</option>
+                        <option value="learning">Đang học</option>
+                        <option value="learned">Đã thuộc</option>
+                    </select>
+                    <select id="sort-vocab" class="filter-select">
+                        <option value="date-desc">Mới nhất</option>
+                        <option value="date-asc">Cũ nhất</option>
+                        <option value="alpha-asc">A &rarr; Z</option>
+                        <option value="alpha-desc">Z &rarr; A</option>
+                        <option value="category">Danh mục</option>
+                    </select>
+                </div>
+                <button class="btn-practice-now" id="btn-vocab-practice">&#9654; Luyện tập (0 từ)</button>
+            </div>
+
+            <!-- Vocabulary Table -->
+            <div class="vocab-table-wrapper">
+                <table class="vocab-table" id="vocab-table">
+                    <thead>
+                        <tr>
+                            <th>Từ</th>
+                            <th>Phiên âm</th>
+                            <th>Nghĩa</th>
+                            <th>Danh mục</th>
+                            <th>Trạng thái</th>
+                            <th>Nghe</th>
+                        </tr>
+                    </thead>
+                    <tbody id="vocab-table-body">
+                        <!-- Rendered by JS -->
+                    </tbody>
+                </table>
+                <p class="empty-state" id="vocab-empty" style="display:none;">
+                    Không tìm thấy từ vựng nào.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- ===================== PROGRESS VIEW ===================== -->
+        <section class="view" id="view-progress">
+
+            <h2 class="progress-title">Tiến độ học tập</h2>
+
+            <!-- Current Phase Progress -->
+            <div class="phase-progress-card">
+                <div class="phase-header">
+                    <h3 id="current-phase-name">Phase 1: Survival English</h3>
+                    <span class="phase-week" id="current-phase-weeks">Tuần 1-8</span>
+                </div>
+                <div class="phase-bar-wrapper">
+                    <div class="phase-bar">
+                        <div class="phase-bar-fill" id="phase-bar-fill" style="width: 0%"></div>
+                    </div>
+                    <span class="phase-percent" id="phase-percent">0%</span>
+                </div>
+                <div class="phase-detail" id="phase-detail">
+                    Tuần 1 / 8
+                </div>
+            </div>
+
+            <!-- Streak Calendar -->
+            <div class="chart-card">
+                <h3 class="card-title">Lịch học tập</h3>
+                <div class="streak-calendar" id="streak-calendar">
+                    <!-- Rendered by JS -->
+                </div>
+                <div class="calendar-legend">
+                    <span class="legend-item"><span class="legend-box legend-none"></span> Chưa học</span>
+                    <span class="legend-item"><span class="legend-box legend-done"></span> Đã học</span>
+                    <span class="legend-item"><span class="legend-box legend-today"></span> Hôm nay</span>
+                </div>
+            </div>
+
+            <!-- Words Per Week Chart -->
+            <div class="chart-card">
+                <h3 class="card-title">Từ vựng học mỗi tuần</h3>
+                <div class="chart-container">
+                    <canvas id="words-per-week-chart"></canvas>
+                </div>
+            </div>
+
+            <!-- Time Per Day Chart -->
+            <div class="chart-card">
+                <h3 class="card-title">Thời gian học mỗi ngày</h3>
+                <div class="chart-container">
+                    <canvas id="time-per-day-chart"></canvas>
+                </div>
+            </div>
+
+            <!-- Milestones -->
+            <div class="milestones-card">
+                <h3 class="card-title">Thành tựu</h3>
+                <div class="milestones-list" id="milestones-list">
+                    <!-- Rendered by JS -->
+                </div>
+            </div>
+
+            <!-- Admin: Set Week/Day -->
+            <div class="admin-card">
+                <h3 class="card-title">⚙️ Admin</h3>
+                <div class="admin-controls">
+                    <div class="admin-row">
+                        <label>Tuần</label>
+                        <input type="number" id="admin-week" min="1" max="24" value="1">
+                        <label>Ngày</label>
+                        <input type="number" id="admin-day" min="1" max="5" value="1">
+                    </div>
+                    <button class="btn-admin-set" id="btn-admin-set-week">Chuyển tới tuần này</button>
+                    <div class="admin-hint" id="admin-status"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ===================== LISTENING VIEW ===================== -->
+        <section class="view" id="view-listening">
+            <h2 class="listening-title">Luyện nghe</h2>
+            <p class="listening-subtitle">Luyện tai nghe tiếng Anh qua các bài tập tương tác</p>
+
+            <!-- Mode selector -->
+            <div class="listening-modes" id="listening-modes">
+                <button class="listening-mode-btn active" data-mode="dictation">
+                    <span class="mode-icon">&#9997;&#65039;</span>
+                    <span class="mode-name">Dictation</span>
+                    <span class="mode-desc">Nghe &amp; viết lại</span>
+                </button>
+                <button class="listening-mode-btn" data-mode="meaning">
+                    <span class="mode-icon">&#129504;</span>
+                    <span class="mode-name">Chọn nghĩa</span>
+                    <span class="mode-desc">Nghe &amp; chọn đáp án</span>
+                </button>
+                <button class="listening-mode-btn" data-mode="word-pick">
+                    <span class="mode-icon">&#128066;</span>
+                    <span class="mode-name">Nghe từ</span>
+                    <span class="mode-desc">Nghe &amp; chọn từ đúng</span>
+                </button>
+            </div>
+
+            <!-- Listening exercise area -->
+            <div class="listening-exercise" id="listening-exercise">
+                <p class="empty-state">Chọn chế độ luyện nghe ở trên để bắt đầu!</p>
+            </div>
+
+            <!-- Results area -->
+            <div class="listening-results" id="listening-results" style="display:none;"></div>
+        </section>
+
+    </main>
+
+    <!-- Encouraging Toast Message -->
+    <div class="toast" id="toast">
+        <span class="toast-icon" id="toast-icon">&#127881;</span>
+        <span class="toast-message" id="toast-message"></span>
+    </div>
+
+    <!-- Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="supabase-service.js"></script>
+
+    <!-- App JavaScript -->
+    <script src="app.js?v=5"></script>
+
+</body>
+</html>

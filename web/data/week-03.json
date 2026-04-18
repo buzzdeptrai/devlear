@@ -1,0 +1,1445 @@
+{
+  "week": 3,
+  "topic": "My Work & Team",
+  "goal": "Mô tả công việc hằng ngày và cách làm việc với team",
+  "phase": "Survival English",
+  "phaseNumber": 1,
+  "totalVocabulary": 32,
+  "days": [
+    {
+      "id": "w03d01",
+      "day": 1,
+      "title": "Daily Routine",
+      "description": "Mô tả công việc hằng ngày bằng tiếng Anh (5-7 câu)",
+      "duration": 30,
+      "warmup": {
+        "instruction": "Nói to 4 câu này (không nhìn bài) để ôn Week 1:",
+        "sentences": [
+          "Hi, I'm Viet. I'm a backend developer.",
+          "I work at [company]. It's a tech company.",
+          "I'm responsible for building APIs.",
+          "I'm currently working on [project name]."
+        ],
+        "pronunciationNotes": [
+          {
+            "word": "responsible",
+            "ipa": "/rɪˈspɑːnsəbl/",
+            "tip": "ri-SPON-so-bo"
+          },
+          {
+            "word": "currently",
+            "ipa": "/ˈkɜːrəntli/",
+            "tip": "CO-ran-li"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "usually",
+          "ipa": "/ˈjuːʒuəli/",
+          "pronunciationVi": "IU-zhu-o-li",
+          "meaning": "Thường (làm gì đó thường xuyên)",
+          "example": "I usually start work at 9 AM.",
+          "category": "time",
+          "audioTip": "Âm 'zh' giữa (giống 'gi' trong tiếng Việt). Nhấn âm 1 (IU). Người Việt hay đọc thành 'iu-su-o-li' - sai!"
+        },
+        {
+          "word": "morning",
+          "ipa": "/ˈmɔːrnɪŋ/",
+          "pronunciationVi": "MO-ning",
+          "meaning": "Buổi sáng",
+          "example": "Every morning, I check my email.",
+          "category": "time",
+          "audioTip": "Nhấn âm 1 (MO). Âm 'r' giữa cuộn lưỡi. Âm 'ng' cuối giống 'ng' tiếng Việt."
+        },
+        {
+          "word": "check",
+          "ipa": "/tʃek/",
+          "pronunciationVi": "CHEK",
+          "meaning": "Kiểm tra",
+          "example": "I check my email first thing in the morning.",
+          "category": "action",
+          "audioTip": "Âm K cuối phải đọc rõ ràng - đừng nuốt! 'CHE-K' không phải 'CHE'."
+        },
+        {
+          "word": "reply",
+          "ipa": "/rɪˈplaɪ/",
+          "pronunciationVi": "ri-PLAI",
+          "meaning": "Trả lời (email, tin nhắn)",
+          "example": "I reply to emails in the afternoon.",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (PLAI). Dùng với 'to': reply TO someone/something. Âm 'r' đầu cuộn lưỡi."
+        },
+        {
+          "word": "attend",
+          "ipa": "/əˈtend/",
+          "pronunciationVi": "o-TEN-D",
+          "meaning": "Tham dự (họp, sự kiện)",
+          "example": "I attend the standup meeting every day.",
+          "category": "meeting",
+          "audioTip": "Nhấn âm 2 (TEN). Âm D cuối phải đọc - đừng nuốt! 'o-TEN-D' không phải 'o-TEN'."
+        },
+        {
+          "word": "review",
+          "ipa": "/rɪˈvjuː/",
+          "pronunciationVi": "ri-VIU",
+          "meaning": "Xem lại / Code review",
+          "example": "I review my task list before coding.",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (VIU). Vừa là danh từ ('a code review') vừa là động từ ('review code')."
+        },
+        {
+          "word": "task",
+          "ipa": "/tæsk/",
+          "pronunciationVi": "TAS-K",
+          "meaning": "Nhiệm vụ / Công việc cụ thể",
+          "example": "I have 5 tasks to complete today.",
+          "category": "work",
+          "audioTip": "Âm SK cuối khó cho người Việt. Tập đọc 'TAS' trước rồi thêm 'K'. Không nuốt âm cuối."
+        },
+        {
+          "word": "lunch",
+          "ipa": "/lʌntʃ/",
+          "pronunciationVi": "LAN-CH",
+          "meaning": "Bữa trưa",
+          "example": "I usually have lunch at 12.",
+          "category": "time",
+          "audioTip": "Âm 'u' đọc như 'a' ngắn. Âm 'ch' cuối giống 'ch' tiếng Việt. Không phải 'lun'."
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "I usually + [verb] ...",
+          "explanation": "Nói về thói quen hằng ngày. 'Usually' đi trước động từ chính.",
+          "examples": [
+            "I usually start work at 9 AM.",
+            "I usually check my email first.",
+            "I usually have lunch at noon."
+          ]
+        },
+        {
+          "pattern": "Every morning, I + [verb] ...",
+          "explanation": "Mô tả việc làm mỗi sáng. 'Every morning' ở đầu câu, theo sau bởi dấu phẩy.",
+          "examples": [
+            "Every morning, I check Slack messages.",
+            "Every morning, I review my task list.",
+            "Every morning, I have a cup of coffee."
+          ]
+        },
+        {
+          "pattern": "First, I ... Then, I ...",
+          "explanation": "Kể thứ tự các việc. 'First' = đầu tiên, 'Then' = sau đó.",
+          "examples": [
+            "First, I check email. Then, I attend the standup.",
+            "First, I review code. Then, I start my tasks.",
+            "First, I plan my day. Then, I start coding."
+          ]
+        },
+        {
+          "pattern": "After that, I + [verb] ...",
+          "explanation": "Nối tiếp thứ tự các việc. Dùng sau 'First... Then...' để tiếp tục kể.",
+          "examples": [
+            "After that, I start coding.",
+            "After that, I reply to messages.",
+            "After that, I have a short break."
+          ]
+        },
+        {
+          "pattern": "At the end of the day, I + [verb] ...",
+          "explanation": "Nói về việc làm cuối ngày. Cụm từ cố định rất hữu ích.",
+          "examples": [
+            "At the end of the day, I update my progress.",
+            "At the end of the day, I push my code.",
+            "At the end of the day, I plan for tomorrow."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "My Daily Routine",
+        "text": "Every morning, I start work at 9 AM. First, I check my email and Slack messages. Then, I attend the daily standup meeting. After that, I review my task list and start coding. I usually have lunch at 12. In the afternoon, I review code and reply to messages. At the end of the day, I update my progress on Jira.",
+        "note": "Điền thông tin thật của bạn vào. Đọc to 3 lần."
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Điền từ còn thiếu vào chỗ trống",
+          "items": [
+            {
+              "sentence": "I _______ start work at 9 AM.",
+              "answer": "usually",
+              "hint": "thường"
+            },
+            {
+              "sentence": "Every _______, I check my email.",
+              "answer": "morning",
+              "hint": "buổi sáng"
+            },
+            {
+              "sentence": "First, I _______ my Slack messages.",
+              "answer": "check",
+              "hint": "kiểm tra"
+            },
+            {
+              "sentence": "Then, I _______ the daily standup.",
+              "answer": "attend",
+              "hint": "tham dự"
+            },
+            {
+              "sentence": "After that, I start my _______.",
+              "answer": "tasks",
+              "hint": "nhiệm vụ"
+            },
+            {
+              "sentence": "I _______ to emails in the afternoon.",
+              "answer": "reply",
+              "hint": "trả lời"
+            },
+            {
+              "sentence": "I _______ my colleagues' code every day.",
+              "answer": "review",
+              "hint": "xem lại"
+            },
+            {
+              "sentence": "I have _______ at 12.",
+              "answer": "lunch",
+              "hint": "bữa trưa"
+            }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Viết về daily routine THẬT của bạn",
+          "items": [
+            {
+              "sentence": "Every morning, I start work at _______.",
+              "answer": "",
+              "hint": "giờ bắt đầu"
+            },
+            {
+              "sentence": "First, I _______.",
+              "answer": "",
+              "hint": "việc đầu tiên"
+            },
+            {
+              "sentence": "Then, I _______.",
+              "answer": "",
+              "hint": "việc tiếp theo"
+            },
+            {
+              "sentence": "After that, I _______.",
+              "answer": "",
+              "hint": "việc tiếp nữa"
+            },
+            {
+              "sentence": "I usually have lunch at _______.",
+              "answer": "",
+              "hint": "giờ ăn trưa"
+            },
+            {
+              "sentence": "At the end of the day, I _______.",
+              "answer": "",
+              "hint": "việc cuối ngày"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Sếp hỏi về công việc hằng ngày",
+          "items": [
+            {
+              "scenario": "Boss asking about daily routine",
+              "prompt": "Roleplay as my foreign boss asking about my daily work routine. Ask me: 'Can you walk me through a typical day at work?' I will describe my daily routine in English. After I finish, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Âm 'zh' trong 'usually' và âm cuối K, D",
+        "description": "Âm 'zh' giống 'gi' tiếng Việt. Âm cuối K và D phải đọc rõ - đừng nuốt!",
+        "drills": [
+          "USUally → USUally → USUally (âm zh)",
+          "checK → checK → checK (âm K cuối)",
+          "tasK → tasK → tasK (âm SK cuối)",
+          "attenD → attenD → attenD (âm D cuối)"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as my foreign boss asking about my daily work routine. Ask me: 'Can you walk me through a typical day at work?' I will describe my daily routine in English. After I finish, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+    },
+    {
+      "id": "w03d02",
+      "day": 2,
+      "title": "Schedule & Meetings",
+      "description": "Nói về lịch trình, giờ họp, sắp xếp cuộc họp",
+      "duration": 30,
+      "warmup": {
+        "instruction": "Nói to 5 câu này (không nhìn bài) để ôn Day 1:",
+        "sentences": [
+          "I usually start work at 9 AM.",
+          "Every morning, I check my email.",
+          "First, I attend the standup. Then, I start coding.",
+          "I review code in the afternoon.",
+          "At the end of the day, I update my progress."
+        ],
+        "pronunciationNotes": []
+      },
+      "vocabulary": [
+        {
+          "word": "schedule",
+          "ipa": "/ˈskedʒuːl/",
+          "pronunciationVi": "SCHE-dzhuu-o",
+          "meaning": "Lịch trình",
+          "example": "Let me check my schedule.",
+          "category": "work",
+          "audioTip": "Phát âm Mỹ: 'SCHE-dzhuu-o' (âm 'sk'). Phát âm Anh: 'SHE-dzhuu-o'. Cả 2 đều đúng!"
+        },
+        {
+          "word": "meeting",
+          "ipa": "/ˈmiːtɪŋ/",
+          "pronunciationVi": "MI-ting",
+          "meaning": "Cuộc họp",
+          "example": "We have a meeting at 10 AM.",
+          "category": "meeting",
+          "audioTip": "Nhấn âm 1 (MI). Kéo dài âm 'i'. Âm 'ng' cuối giống 'ng' tiếng Việt."
+        },
+        {
+          "word": "standup",
+          "ipa": "/ˈstændʌp/",
+          "pronunciationVi": "STEN-dap",
+          "meaning": "Họp standup (họp nhanh hằng ngày)",
+          "example": "We have a standup at 9:30 every morning.",
+          "category": "meeting",
+          "audioTip": "Nhấn âm 1 (STEN). Từ ghép: stand + up. Âm P cuối đọc nhẹ."
+        },
+        {
+          "word": "weekly",
+          "ipa": "/ˈwiːkli/",
+          "pronunciationVi": "UIK-li",
+          "meaning": "Hằng tuần",
+          "example": "We have a weekly meeting on Monday.",
+          "category": "time",
+          "audioTip": "Âm 'w' đầu: mím môi thành hình chữ O rồi nói. Kéo dài âm 'i'. Âm 'ly' cuối đọc nhẹ."
+        },
+        {
+          "word": "available",
+          "ipa": "/əˈveɪləbl/",
+          "pronunciationVi": "o-VEI-lo-bo",
+          "meaning": "Có thể / Rảnh / Sẵn sàng",
+          "example": "I'm available at 3 PM.",
+          "category": "time",
+          "audioTip": "Nhấn âm 2 (VEI). Người Việt hay đọc sai thành 'a-vai-la-bo'. Nhớ: o-VEI-lo-bo."
+        },
+        {
+          "word": "slot",
+          "ipa": "/slɑːt/",
+          "pronunciationVi": "SLOT",
+          "meaning": "Khung giờ (trong lịch)",
+          "example": "Is there a free slot in your calendar?",
+          "category": "time",
+          "audioTip": "Âm 'sl' đầu đọc nhanh liền. Âm T cuối đọc rõ. Từ này rất hay dùng khi sắp xếp lịch."
+        },
+        {
+          "word": "postpone",
+          "ipa": "/poʊstˈpoʊn/",
+          "pronunciationVi": "post-PON",
+          "meaning": "Hoãn lại",
+          "example": "Can we postpone the meeting to next week?",
+          "category": "meeting",
+          "audioTip": "Nhấn âm 2 (PON). Âm 'st' giữa đọc nhanh. Âm N cuối đọc rõ."
+        },
+        {
+          "word": "reschedule",
+          "ipa": "/riːˈskedʒuːl/",
+          "pronunciationVi": "ri-SCHE-dzhuu-o",
+          "meaning": "Đổi lịch / Sắp xếp lại",
+          "example": "Can we reschedule to tomorrow?",
+          "category": "meeting",
+          "audioTip": "Re + schedule. Nhấn âm 2 (SCHE). Dùng với 'to': reschedule TO another time."
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "We have a [meeting] at [time]",
+          "explanation": "Nói về cuộc họp có sẵn trong lịch. Dùng 'at' với giờ cụ thể.",
+          "examples": [
+            "We have a standup at 9:30 AM.",
+            "We have a weekly meeting on Monday at 2 PM.",
+            "We have a sprint review on Friday."
+          ]
+        },
+        {
+          "pattern": "I'm available at/on ...",
+          "explanation": "Nói về thời gian rảnh. 'at' + giờ, 'on' + ngày.",
+          "examples": [
+            "I'm available at 2 PM.",
+            "I'm available on Thursday afternoon.",
+            "I'm not available in the morning."
+          ]
+        },
+        {
+          "pattern": "Can we reschedule to ...?",
+          "explanation": "Đề nghị đổi lịch họp. Lịch sự, dùng trong công việc hằng ngày.",
+          "examples": [
+            "Can we reschedule to 3 PM?",
+            "Can we reschedule to next Tuesday?",
+            "Can we postpone the meeting to Friday?"
+          ]
+        },
+        {
+          "pattern": "The meeting starts at ...",
+          "explanation": "Thông báo giờ bắt đầu cuộc họp.",
+          "examples": [
+            "The meeting starts at 10 AM.",
+            "The standup starts at 9:30 every day.",
+            "The sprint review starts at 3 PM on Friday."
+          ]
+        },
+        {
+          "pattern": "Let me check my schedule",
+          "explanation": "Trả lời khi ai đó hỏi bạn có rảnh không. Rất tự nhiên và chuyên nghiệp.",
+          "examples": [
+            "Let me check my schedule and get back to you.",
+            "Let me check my schedule. I think I'm free at 3 PM.",
+            "Sure, let me check my schedule first."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "My Work Schedule",
+        "text": "My schedule is quite regular. We have a standup meeting at 9:30 every morning. On Monday, we have a weekly team meeting at 2 PM. I usually have meetings in the morning. In the afternoon, I'm available for coding. If you need to meet, let me check my schedule first. We can reschedule to another time slot if needed.",
+        "note": "Thay thế giờ và ngày bằng lịch trình thật của bạn."
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Điền từ còn thiếu vào chỗ trống",
+          "items": [
+            {
+              "sentence": "We have a _______ meeting at 9:30 every morning.",
+              "answer": "standup",
+              "hint": "họp nhanh hằng ngày"
+            },
+            {
+              "sentence": "Let me check my _______ first.",
+              "answer": "schedule",
+              "hint": "lịch trình"
+            },
+            {
+              "sentence": "I'm _______ at 3 PM this afternoon.",
+              "answer": "available",
+              "hint": "rảnh/có thể"
+            },
+            {
+              "sentence": "The _______ starts at 10 AM.",
+              "answer": "meeting",
+              "hint": "cuộc họp"
+            },
+            {
+              "sentence": "Can we _______ to next Tuesday?",
+              "answer": "reschedule",
+              "hint": "đổi lịch"
+            },
+            {
+              "sentence": "We have a _______ team meeting on Monday.",
+              "answer": "weekly",
+              "hint": "hằng tuần"
+            },
+            {
+              "sentence": "I need to _______ the meeting because of a conflict.",
+              "answer": "postpone",
+              "hint": "hoãn lại"
+            },
+            {
+              "sentence": "Is there a free _______ in your calendar?",
+              "answer": "slot",
+              "hint": "khung giờ"
+            }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Viết về lịch trình THẬT của bạn",
+          "items": [
+            {
+              "sentence": "My schedule is _______.",
+              "answer": "",
+              "hint": "bình thường/bận rộn"
+            },
+            {
+              "sentence": "We have a standup at _______ every _______.",
+              "answer": "",
+              "hint": "giờ + ngày"
+            },
+            {
+              "sentence": "On _______, we have a _______ meeting at _______.",
+              "answer": "",
+              "hint": "thứ + loại họp + giờ"
+            },
+            {
+              "sentence": "I usually have meetings in the _______.",
+              "answer": "",
+              "hint": "sáng/chiều"
+            },
+            {
+              "sentence": "In the _______, I'm available for _______.",
+              "answer": "",
+              "hint": "thời gian + việc gì"
+            },
+            {
+              "sentence": "If you need to meet, _______.",
+              "answer": "",
+              "hint": "bạn sẽ làm gì"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Đồng nghiệp muốn sắp xếp cuộc họp",
+          "items": [
+            {
+              "scenario": "Scheduling a meeting with colleague",
+              "prompt": "Roleplay as my foreign colleague trying to schedule a meeting with me. Ask me: 'When are you available this week?' Then try to find a time that works for both of us. I will respond in English about my schedule. After the conversation, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Âm 'sch' trong schedule và âm 'w' đầu",
+        "description": "Âm 'sch' đọc như 'sk' (Mỹ) hoặc 'sh' (Anh). Âm 'w' mím môi thành hình O.",
+        "drills": [
+          "SCHEdule → SCHEdule → SCHEdule",
+          "aVAILable → aVAILable → aVAILable",
+          "WEEKly → WEEKly → WEEKly",
+          "postPONE → postPONE → postPONE"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as my foreign colleague trying to schedule a meeting with me. Ask me: 'When are you available this week?' Then try to find a time that works for both of us. I will respond in English about my schedule. After the conversation, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+    },
+    {
+      "id": "w03d03",
+      "day": 3,
+      "title": "Team Collaboration",
+      "description": "Nói về cách làm việc với team, yêu cầu và phản hồi",
+      "duration": 30,
+      "warmup": {
+        "instruction": "Trả lời nhanh (nói to) để ôn Day 1+2:",
+        "sentences": [
+          "Q: What do you usually do first every morning? → A: I usually check my email and Slack messages.",
+          "Q: When is your standup meeting? → A: We have a standup at ___ every morning.",
+          "Q: Are you available this afternoon? → A: Let me check my schedule. I'm available at ___."
+        ],
+        "pronunciationNotes": []
+      },
+      "vocabulary": [
+        {
+          "word": "assign",
+          "ipa": "/əˈsaɪn/",
+          "pronunciationVi": "o-SAIN",
+          "meaning": "Giao việc / Phân công",
+          "example": "My team lead assigns tasks to each member.",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (SAIN). Âm N cuối phải đọc. Dùng với 'to': assign something TO someone."
+        },
+        {
+          "word": "discuss",
+          "ipa": "/dɪˈskʌs/",
+          "pronunciationVi": "di-SKAS",
+          "meaning": "Thảo luận",
+          "example": "We need to discuss the API design.",
+          "category": "meeting",
+          "audioTip": "Nhấn âm 2 (SKAS). KHÔNG dùng 'about' sau discuss. Nói 'discuss the issue' KHÔNG phải 'discuss about the issue'."
+        },
+        {
+          "word": "update",
+          "ipa": "/ˈʌpdeɪt/",
+          "pronunciationVi": "AP-dei-t",
+          "meaning": "Cập nhật (vừa là danh từ vừa là động từ)",
+          "example": "I'll update you on the progress.",
+          "category": "action",
+          "audioTip": "Danh từ: nhấn âm 1 (AP). Động từ: nhấn âm 2 (upDATE). Âm T cuối đọc rõ."
+        },
+        {
+          "word": "share",
+          "ipa": "/ʃer/",
+          "pronunciationVi": "SHE-O",
+          "meaning": "Chia sẻ",
+          "example": "Can you share the document with me?",
+          "category": "action",
+          "audioTip": "Âm 'sh' đầu giống 'sh' trong 'shirt'. Âm 'r' cuối cuộn lưỡi nhẹ. Dùng với 'with'."
+        },
+        {
+          "word": "support",
+          "ipa": "/səˈpɔːrt/",
+          "pronunciationVi": "so-PO-T",
+          "meaning": "Hỗ trợ",
+          "example": "My colleagues support me when I'm stuck.",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (PO). Âm T cuối đọc rõ. Vừa là danh từ vừa là động từ."
+        },
+        {
+          "word": "feedback",
+          "ipa": "/ˈfiːdbæk/",
+          "pronunciationVi": "PHID-bek",
+          "meaning": "Phản hồi / Góp ý",
+          "example": "Please give me feedback on my code.",
+          "category": "work",
+          "audioTip": "Nhấn âm 1 (PHID). Danh từ không đếm được: 'give feedback' KHÔNG phải 'give a feedback'. Âm K cuối đọc rõ."
+        },
+        {
+          "word": "approve",
+          "ipa": "/əˈpruːv/",
+          "pronunciationVi": "o-PRUUV",
+          "meaning": "Duyệt / Chấp thuận",
+          "example": "Please approve my pull request.",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (PRUUV). Âm V cuối rung dây thanh. Đặt tay lên cổ để cảm nhận âm V."
+        },
+        {
+          "word": "merge",
+          "ipa": "/mɜːrdʒ/",
+          "pronunciationVi": "MO-DZH",
+          "meaning": "Merge / Gộp code vào nhánh chính",
+          "example": "I'll merge the branch after the review.",
+          "category": "tech-term",
+          "audioTip": "Âm 'er' giữa đọc như 'o' (Mỹ). Âm 'ge' cuối đọc như 'dzh'. Từ quen thuộc với developer!"
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "I need to discuss [X] with [person]",
+          "explanation": "Nói về việc cần thảo luận. Nhớ: KHÔNG dùng 'about' sau 'discuss'.",
+          "examples": [
+            "I need to discuss the API design with my team lead.",
+            "I need to discuss the timeline with the PM.",
+            "We need to discuss this bug with the QA team."
+          ]
+        },
+        {
+          "pattern": "Can you share [X]? / Could you share [X]?",
+          "explanation": "Yêu cầu chia sẻ tài liệu, thông tin. 'Could' lịch sự hơn 'Can'.",
+          "examples": [
+            "Can you share the Figma design?",
+            "Could you share the API documentation?",
+            "Can you share the meeting notes?"
+          ]
+        },
+        {
+          "pattern": "I'll update you on ...",
+          "explanation": "Hứa sẽ cập nhật thông tin. Rất chuyên nghiệp và thường dùng.",
+          "examples": [
+            "I'll update you on the progress after lunch.",
+            "I'll update you on the bug fix tomorrow.",
+            "I'll update you after the meeting."
+          ]
+        },
+        {
+          "pattern": "Please approve my PR",
+          "explanation": "Yêu cầu duyệt code. PR = Pull Request. Rất thường dùng hằng ngày.",
+          "examples": [
+            "Please approve my pull request when you have time.",
+            "Could you approve the PR? I need to deploy today.",
+            "I've addressed the feedback. Please approve when ready."
+          ]
+        },
+        {
+          "pattern": "Let me merge this branch",
+          "explanation": "Thông báo sẽ merge code. Thường dùng sau khi PR được approve.",
+          "examples": [
+            "Let me merge this branch after the review.",
+            "I'll merge the code after you approve.",
+            "Let me merge and deploy before end of day."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "Working With My Team",
+        "text": "I work closely with my team every day. My team lead assigns tasks to each member. We discuss technical issues during the standup. I usually share my progress on Slack. When I need help, my colleagues support me. After I finish coding, I create a PR and ask for feedback. My team lead reviews the code and approves the PR. Then I merge the branch to the main codebase.",
+        "note": "Thay thế thông tin bằng cách làm việc thật của team bạn."
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Điền từ còn thiếu vào chỗ trống",
+          "items": [
+            {
+              "sentence": "My team lead _______ tasks to each member.",
+              "answer": "assigns",
+              "hint": "giao việc"
+            },
+            {
+              "sentence": "We need to _______ the API design with the frontend team.",
+              "answer": "discuss",
+              "hint": "thảo luận"
+            },
+            {
+              "sentence": "Can you _______ the document with me?",
+              "answer": "share",
+              "hint": "chia sẻ"
+            },
+            {
+              "sentence": "I'll _______ you on the progress tomorrow.",
+              "answer": "update",
+              "hint": "cập nhật"
+            },
+            {
+              "sentence": "My colleagues always _______ me when I'm stuck.",
+              "answer": "support",
+              "hint": "hỗ trợ"
+            },
+            {
+              "sentence": "Please give me _______ on my code.",
+              "answer": "feedback",
+              "hint": "phản hồi"
+            },
+            {
+              "sentence": "Could you _______ my pull request?",
+              "answer": "approve",
+              "hint": "duyệt"
+            },
+            {
+              "sentence": "Let me _______ this branch after the review.",
+              "answer": "merge",
+              "hint": "gộp code"
+            }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Viết về cách làm việc với team THẬT của bạn",
+          "items": [
+            {
+              "sentence": "I work closely with _______.",
+              "answer": "",
+              "hint": "ai / team nào"
+            },
+            {
+              "sentence": "My _______ assigns tasks to _______.",
+              "answer": "",
+              "hint": "ai giao việc + cho ai"
+            },
+            {
+              "sentence": "We discuss _______ during _______.",
+              "answer": "",
+              "hint": "thảo luận gì + khi nào"
+            },
+            {
+              "sentence": "I usually share my progress on _______.",
+              "answer": "",
+              "hint": "dùng tool gì"
+            },
+            {
+              "sentence": "When I need help, _______.",
+              "answer": "",
+              "hint": "ai hỗ trợ bạn"
+            },
+            {
+              "sentence": "After I finish coding, I _______.",
+              "answer": "",
+              "hint": "bạn làm gì"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Đồng nghiệp frontend cần hỗ trợ API",
+          "items": [
+            {
+              "scenario": "Frontend colleague needs API help",
+              "prompt": "Roleplay as my frontend colleague. You need my help with the API. Ask me to share the API documentation. Then discuss when I can finish the new endpoint. I will respond in English. After the conversation, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Âm V cuối (approve) và âm S cuối (discuss)",
+        "description": "Âm V cuối rung dây thanh (đặt tay lên cổ để cảm nhận). Âm S cuối không rung.",
+        "drills": [
+          "apPROVE → apPROVE → apPROVE (âm V rung)",
+          "disCUSS → disCUSS → disCUSS (âm S cuối)",
+          "asSIGN → asSIGN → asSIGN (âm N cuối)",
+          "FEEDback → FEEDback → FEEDback (âm K cuối)"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as my frontend colleague. You need my help with the API. Ask me to share the API documentation. Then discuss when I can finish the new endpoint. I will respond in English. After the conversation, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+    },
+    {
+      "id": "w03d04",
+      "day": 4,
+      "title": "Work in Progress",
+      "description": "Mô tả công việc đang làm, trạng thái: đang làm / bị kẹt / gần xong",
+      "duration": 30,
+      "warmup": {
+        "instruction": "30-second challenge! Nói không nhìn bài (ôn Day 1-3):",
+        "sentences": [
+          "I usually start work at 9 AM.",
+          "We have a standup at 9:30 every morning.",
+          "My team lead assigns tasks to each member.",
+          "I discuss issues with my team and share progress on Slack."
+        ],
+        "pronunciationNotes": []
+      },
+      "vocabulary": [
+        {
+          "word": "finish",
+          "ipa": "/ˈfɪnɪʃ/",
+          "pronunciationVi": "PHI-nish",
+          "meaning": "Hoàn thành / Xong",
+          "example": "I need to finish this task by Friday.",
+          "category": "action",
+          "audioTip": "Nhấn âm 1 (PHI). Âm 'sh' cuối giống 'sh' trong 'shirt'. Dùng với động từ V-ing: finish doing something."
+        },
+        {
+          "word": "complete",
+          "ipa": "/kəmˈpliːt/",
+          "pronunciationVi": "com-PLIT",
+          "meaning": "Hoàn tất (trang trọng hơn finish)",
+          "example": "I can complete everything by Friday.",
+          "category": "action",
+          "audioTip": "Nhấn âm 2 (PLIT). Trang trọng hơn 'finish'. Dùng trong email/báo cáo: 'The task is completed.'"
+        },
+        {
+          "word": "almost",
+          "ipa": "/ˈɔːlmoʊst/",
+          "pronunciationVi": "OL-most",
+          "meaning": "Gần (gần xong, gần hết)",
+          "example": "I've almost finished the feature.",
+          "category": "general",
+          "audioTip": "Nhấn âm 1 (OL). Âm 'l' ở giữa đọc nhẹ. Rất hữu ích: 'almost done' = 'gần xong'."
+        },
+        {
+          "word": "stuck",
+          "ipa": "/stʌk/",
+          "pronunciationVi": "STAK",
+          "meaning": "Bị kẹt / Bị mắc (không tiến được)",
+          "example": "I'm stuck on a database issue.",
+          "category": "work",
+          "audioTip": "Âm 'st' đầu đọc nhanh liền. Âm K cuối đọc rõ. Dùng với 'on': I'm stuck ON something."
+        },
+        {
+          "word": "blocker",
+          "ipa": "/ˈblɑːkər/",
+          "pronunciationVi": "BLO-co",
+          "meaning": "Trở ngại / Vấn đề chặn tiến độ",
+          "example": "There's a blocker: the API is down.",
+          "category": "project",
+          "audioTip": "Nhấn âm 1 (BLO). Từ này rất thường dùng trong standup. 'Do you have any blockers?' = bạn có trở ngại gì không?"
+        },
+        {
+          "word": "fix",
+          "ipa": "/fɪks/",
+          "pronunciationVi": "PHIK-S",
+          "meaning": "Sửa (lỗi, bug)",
+          "example": "I need to fix this bug before deploying.",
+          "category": "action",
+          "audioTip": "Âm KS cuối (2 âm phụ âm). Đọc rõ: 'PHI-KS' không phải 'PHI'. Từ quen thuộc: 'fix a bug', 'hotfix'."
+        },
+        {
+          "word": "test",
+          "ipa": "/test/",
+          "pronunciationVi": "TES-T",
+          "meaning": "Kiểm thử / Test",
+          "example": "I need to test the new feature.",
+          "category": "tech-term",
+          "audioTip": "Âm ST cuối: 'TE-ST' (không nuốt âm T cuối!). Danh từ và động từ giống nhau."
+        },
+        {
+          "word": "deploy",
+          "ipa": "/dɪˈplɔɪ/",
+          "pronunciationVi": "di-PLOI",
+          "meaning": "Triển khai (đẩy code lên server)",
+          "example": "We need to deploy to production tomorrow.",
+          "category": "tech-term",
+          "audioTip": "Nhấn âm 2 (PLOI). Danh từ là 'deployment'. Từ quen thuộc với developer: 'deploy to staging/production'."
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "I'm working on + [task]",
+          "explanation": "Mô tả việc đang làm NGAY BÂY GIỜ. Dùng thì hiện tại tiếp diễn (Present Continuous).",
+          "examples": [
+            "I'm working on the payment API.",
+            "I'm working on fixing a bug in the login flow.",
+            "I'm working on the database migration."
+          ]
+        },
+        {
+          "pattern": "I've almost finished + [task]",
+          "explanation": "Nói việc gần xong. 'I've' = 'I have' (hiện tại hoàn thành). Rất hữu ích trong standup.",
+          "examples": [
+            "I've almost finished the user authentication.",
+            "I've almost finished the database migration.",
+            "I've almost finished testing the new feature."
+          ]
+        },
+        {
+          "pattern": "I'm stuck on + [problem]",
+          "explanation": "Nói khi bị kẹt. Dùng 'on' sau 'stuck'. Rất quan trọng - biết nói 'bị kẹt' để xin hỗ trợ.",
+          "examples": [
+            "I'm stuck on a database connection issue.",
+            "I'm stuck on this bug. Can you help me?",
+            "I'm stuck on the API integration."
+          ]
+        },
+        {
+          "pattern": "There's a blocker: + [problem]",
+          "explanation": "Báo cáo trở ngại trong standup. Sau dấu ':' là mô tả vấn đề.",
+          "examples": [
+            "There's a blocker: the third-party API is down.",
+            "There's a blocker: I need access to the staging server.",
+            "There's a blocker: waiting for the design team."
+          ]
+        },
+        {
+          "pattern": "I need to fix [X] before [Y]",
+          "explanation": "Nói về thứ tự công việc. 'before' = trước khi. Rất logic cho developer.",
+          "examples": [
+            "I need to fix this bug before I can deploy.",
+            "I need to fix the test before merging.",
+            "I need to fix the validation before testing."
+          ]
+        }
+      ],
+      "modelParagraph": {
+        "title": "My Work Status Update",
+        "text": "Right now, I'm working on the payment integration feature. I've almost finished the API endpoint. But I'm stuck on a validation issue. There's a blocker: I need the payment gateway credentials. I need to fix this before I can test the full flow. After that, I'll deploy to the staging server. I think I can complete everything by Friday.",
+        "note": "Thay thế thông tin bằng trạng thái công việc thật của bạn."
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Điền từ còn thiếu vào chỗ trống",
+          "items": [
+            {
+              "sentence": "I'm _______ on the payment API right now.",
+              "answer": "working",
+              "hint": "đang làm"
+            },
+            {
+              "sentence": "I've _______ finished the database migration.",
+              "answer": "almost",
+              "hint": "gần"
+            },
+            {
+              "sentence": "I'm _______ on a tricky bug.",
+              "answer": "stuck",
+              "hint": "bị kẹt"
+            },
+            {
+              "sentence": "There's a _______: the staging server is down.",
+              "answer": "blocker",
+              "hint": "trở ngại"
+            },
+            {
+              "sentence": "I need to _______ this bug before deploying.",
+              "answer": "fix",
+              "hint": "sửa"
+            },
+            {
+              "sentence": "Let me _______ the new feature first.",
+              "answer": "test",
+              "hint": "kiểm thử"
+            },
+            {
+              "sentence": "I can _______ everything by Friday.",
+              "answer": "complete",
+              "hint": "hoàn tất"
+            },
+            {
+              "sentence": "We need to _______ to production next week.",
+              "answer": "deploy",
+              "hint": "triển khai"
+            }
+          ]
+        },
+        {
+          "type": "fill-blank",
+          "instruction": "Viết về trạng thái công việc THẬT của bạn",
+          "items": [
+            {
+              "sentence": "Right now, I'm working on _______.",
+              "answer": "",
+              "hint": "đang làm gì"
+            },
+            {
+              "sentence": "I've almost finished _______.",
+              "answer": "",
+              "hint": "gần xong gì"
+            },
+            {
+              "sentence": "I'm stuck on _______.",
+              "answer": "",
+              "hint": "bị kẹt ở đâu (hoặc 'nothing - everything is smooth')"
+            },
+            {
+              "sentence": "There's a blocker: _______.",
+              "answer": "",
+              "hint": "trở ngại gì (hoặc 'no blockers')"
+            },
+            {
+              "sentence": "I need to fix _______ before _______.",
+              "answer": "",
+              "hint": "sửa gì + trước khi gì"
+            },
+            {
+              "sentence": "I think I can complete everything by _______.",
+              "answer": "",
+              "hint": "khi nào xong"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay với Claude: Standup meeting hằng ngày",
+          "items": [
+            {
+              "scenario": "Daily standup meeting",
+              "prompt": "Roleplay as my team lead during a daily standup meeting. Ask me: 'What did you work on yesterday? What are you working on today? Do you have any blockers?' I will answer in English using the standup format. After I finish, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Âm -ed cuối động từ (3 cách đọc)",
+        "description": "Sau âm /t/,/d/ đọc /ɪd/. Sau âm vô thanh đọc /t/. Sau âm hữu thanh đọc /d/.",
+        "drills": [
+          "fixED → /fikst/ (âm T) → fixED → fixED",
+          "testED → /testɪd/ (âm ID) → testED → testED",
+          "deployED → /dɪplɔɪd/ (âm D) → deployED → deployED",
+          "finishED → /fɪnɪʃt/ (âm T) → finishED → finishED"
+        ]
+      },
+      "roleplayPrompt": "Roleplay as my team lead during a daily standup meeting. Ask me: 'What did you work on yesterday? What are you working on today? Do you have any blockers?' I will answer in English using the standup format. After I finish, correct my 2-3 main mistakes. Explain corrections in Vietnamese. Keep it encouraging!"
+    },
+    {
+      "id": "w03d05",
+      "day": 5,
+      "title": "Review & Practice",
+      "description": "Ôn tập tất cả Day 1-4, luyện nói mô tả 1 ngày làm việc hoàn chỉnh",
+      "duration": 30,
+      "isReview": true,
+      "warmup": {
+        "instruction": "Ôn nhanh: Đọc nghĩa tiếng Việt, nói từ tiếng Anh (không nhìn bài)",
+        "sentences": [],
+        "pronunciationNotes": []
+      },
+      "vocabulary": [],
+      "reviewQuiz": {
+        "instruction": "Đọc nghĩa tiếng Việt, trả lời bằng tiếng Anh. Không nhìn bài!",
+        "items": [
+          {
+            "meaningVi": "Thường (làm gì đó)",
+            "answer": "usually",
+            "day": 1
+          },
+          {
+            "meaningVi": "Buổi sáng",
+            "answer": "morning",
+            "day": 1
+          },
+          {
+            "meaningVi": "Kiểm tra",
+            "answer": "check",
+            "day": 1
+          },
+          {
+            "meaningVi": "Trả lời (email)",
+            "answer": "reply",
+            "day": 1
+          },
+          {
+            "meaningVi": "Tham dự (họp)",
+            "answer": "attend",
+            "day": 1
+          },
+          {
+            "meaningVi": "Xem lại / Code review",
+            "answer": "review",
+            "day": 1
+          },
+          {
+            "meaningVi": "Nhiệm vụ",
+            "answer": "task",
+            "day": 1
+          },
+          {
+            "meaningVi": "Bữa trưa",
+            "answer": "lunch",
+            "day": 1
+          },
+          {
+            "meaningVi": "Lịch trình",
+            "answer": "schedule",
+            "day": 2
+          },
+          {
+            "meaningVi": "Cuộc họp",
+            "answer": "meeting",
+            "day": 2
+          },
+          {
+            "meaningVi": "Họp nhanh hằng ngày",
+            "answer": "standup",
+            "day": 2
+          },
+          {
+            "meaningVi": "Hằng tuần",
+            "answer": "weekly",
+            "day": 2
+          },
+          {
+            "meaningVi": "Rảnh / Sẵn sàng",
+            "answer": "available",
+            "day": 2
+          },
+          {
+            "meaningVi": "Khung giờ",
+            "answer": "slot",
+            "day": 2
+          },
+          {
+            "meaningVi": "Hoãn lại",
+            "answer": "postpone",
+            "day": 2
+          },
+          {
+            "meaningVi": "Đổi lịch",
+            "answer": "reschedule",
+            "day": 2
+          },
+          {
+            "meaningVi": "Giao việc",
+            "answer": "assign",
+            "day": 3
+          },
+          {
+            "meaningVi": "Thảo luận",
+            "answer": "discuss",
+            "day": 3
+          },
+          {
+            "meaningVi": "Cập nhật",
+            "answer": "update",
+            "day": 3
+          },
+          {
+            "meaningVi": "Chia sẻ",
+            "answer": "share",
+            "day": 3
+          },
+          {
+            "meaningVi": "Hỗ trợ",
+            "answer": "support",
+            "day": 3
+          },
+          {
+            "meaningVi": "Phản hồi",
+            "answer": "feedback",
+            "day": 3
+          },
+          {
+            "meaningVi": "Duyệt (PR)",
+            "answer": "approve",
+            "day": 3
+          },
+          {
+            "meaningVi": "Merge code",
+            "answer": "merge",
+            "day": 3
+          },
+          {
+            "meaningVi": "Hoàn thành",
+            "answer": "finish",
+            "day": 4
+          },
+          {
+            "meaningVi": "Hoàn tất",
+            "answer": "complete",
+            "day": 4
+          },
+          {
+            "meaningVi": "Gần (gần xong)",
+            "answer": "almost",
+            "day": 4
+          },
+          {
+            "meaningVi": "Bị kẹt",
+            "answer": "stuck",
+            "day": 4
+          },
+          {
+            "meaningVi": "Trở ngại",
+            "answer": "blocker",
+            "day": 4
+          },
+          {
+            "meaningVi": "Sửa lỗi",
+            "answer": "fix",
+            "day": 4
+          },
+          {
+            "meaningVi": "Kiểm thử",
+            "answer": "test",
+            "day": 4
+          },
+          {
+            "meaningVi": "Triển khai",
+            "answer": "deploy",
+            "day": 4
+          }
+        ]
+      },
+      "patterns": [],
+      "fullIntroductionTemplate": {
+        "title": "A Day in My Work Life (Day 1+2+3+4)",
+        "instruction": "Điền thông tin thật, đọc to 3 lần. Sau đó thử nói không nhìn bài trong 60 giây.",
+        "template": [
+          "Every morning, I start work at _______.",
+          "First, I check my _______ and _______ messages.",
+          "Then, I attend the standup at _______.",
+          "",
+          "We have a weekly _______ meeting on _______.",
+          "I'm usually available in the _______ for coding.",
+          "If someone needs to meet, I check my _______ first.",
+          "",
+          "My team lead assigns _______ to each member.",
+          "I discuss technical issues with _______.",
+          "When I finish coding, I ask for _______ and create a PR.",
+          "My reviewer _______ the PR, then I _______ the code.",
+          "",
+          "Right now, I'm working on _______.",
+          "I've almost _______ the _______.",
+          "I need to _______ and _______ before deploying.",
+          "I think I can complete everything by _______."
+        ]
+      },
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "instruction": "Quick Quiz: Chọn từ đúng để hoàn thành câu",
+          "items": [
+            {
+              "sentence": "I _______ start work at 9 AM.",
+              "answer": "usually",
+              "hint": "thường"
+            },
+            {
+              "sentence": "We have a _______ at 9:30 every morning.",
+              "answer": "standup",
+              "hint": "họp nhanh"
+            },
+            {
+              "sentence": "Let me check my _______ first.",
+              "answer": "schedule",
+              "hint": "lịch trình"
+            },
+            {
+              "sentence": "I'm _______ at 3 PM.",
+              "answer": "available",
+              "hint": "rảnh"
+            },
+            {
+              "sentence": "My team lead _______ tasks to each member.",
+              "answer": "assigns",
+              "hint": "giao việc"
+            },
+            {
+              "sentence": "Could you _______ the document with me?",
+              "answer": "share",
+              "hint": "chia sẻ"
+            },
+            {
+              "sentence": "Please _______ my pull request.",
+              "answer": "approve",
+              "hint": "duyệt"
+            },
+            {
+              "sentence": "I'm _______ on a database issue.",
+              "answer": "stuck",
+              "hint": "bị kẹt"
+            },
+            {
+              "sentence": "I need to _______ this bug before deploying.",
+              "answer": "fix",
+              "hint": "sửa"
+            },
+            {
+              "sentence": "We need to _______ to staging today.",
+              "answer": "deploy",
+              "hint": "triển khai"
+            }
+          ]
+        },
+        {
+          "type": "reorder",
+          "instruction": "Sắp xếp các câu thành đoạn mô tả ngày làm việc (đánh số thứ tự)",
+          "items": [
+            {
+              "shuffled": [
+                "I need to fix a bug before deploying.",
+                "Every morning, I check my email and Slack.",
+                "My reviewer approves the PR, then I merge.",
+                "We have a standup at 9:30.",
+                "I'm working on the payment API.",
+                "My team lead assigns tasks to each member.",
+                "At the end of the day, I update my progress."
+              ],
+              "correctOrder": [
+                "Every morning, I check my email and Slack.",
+                "We have a standup at 9:30.",
+                "My team lead assigns tasks to each member.",
+                "I'm working on the payment API.",
+                "I need to fix a bug before deploying.",
+                "My reviewer approves the PR, then I merge.",
+                "At the end of the day, I update my progress."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "instruction": "Roleplay tổng hợp: Daily standup meeting đầy đủ",
+          "items": [
+            {
+              "scenario": "Full daily standup meeting",
+              "prompt": "Roleplay as my foreign team lead running a daily standup meeting. Follow this standup format and ask me: 1) 'What did you work on yesterday?', 2) 'What are you working on today?', 3) 'Do you have any blockers?', 4) Then ask a follow-up question about my schedule or tasks, 5) End with 'Thanks for the update!'. After the conversation, give me: Score X/10, Top 3 mistakes to fix, 1 thing I did well. Explain everything in Vietnamese."
+            }
+          ]
+        }
+      ],
+      "pronunciationFocus": {
+        "title": "Tổng ôn phát âm tuần 2",
+        "description": "Ôn lại tất cả âm khó từ Day 1-4: âm cuối, trọng âm, âm -ed.",
+        "drills": [
+          "checK, tasK, attenD, luncH (âm cuối - Day 1)",
+          "SCHEdule, aVAILable, WEEKly (trọng âm - Day 2)",
+          "apPROVE, disCUSS, asSIGN (âm cuối V, S, N - Day 3)",
+          "fixED /fikst/, testED /testɪd/, deployED /dɪplɔɪd/ (âm -ed - Day 4)"
+        ]
+      },
+      "speakingChallenge": {
+        "title": "1-Minute Speaking Challenge: A Day in My Work Life",
+        "instruction": "Bấm đồng hồ 60 giây. Nói về 'A typical day at work' KHÔNG nhìn template. Không cần perfect - cứ nói!",
+        "selfAssessment": [
+          {
+            "milestone": "Nói được 30 giây?",
+            "points": 1
+          },
+          {
+            "milestone": "Nói được 45 giây?",
+            "points": 2
+          },
+          {
+            "milestone": "Nói được 60 giây?",
+            "points": 3
+          },
+          {
+            "milestone": "Tự tin khi nói?",
+            "points": 1
+          }
+        ]
+      },
+      "weekSummary": {
+        "totalWords": 32,
+        "wordsByDay": {
+          "day1": [
+            "usually",
+            "morning",
+            "check",
+            "reply",
+            "attend",
+            "review",
+            "task",
+            "lunch"
+          ],
+          "day2": [
+            "schedule",
+            "meeting",
+            "standup",
+            "weekly",
+            "available",
+            "slot",
+            "postpone",
+            "reschedule"
+          ],
+          "day3": [
+            "assign",
+            "discuss",
+            "update",
+            "share",
+            "support",
+            "feedback",
+            "approve",
+            "merge"
+          ],
+          "day4": [
+            "finish",
+            "complete",
+            "almost",
+            "stuck",
+            "blocker",
+            "fix",
+            "test",
+            "deploy"
+          ]
+        },
+        "grammarPoints": [
+          {
+            "topic": "Simple Present (thói quen)",
+            "example": "I usually check my email.",
+            "day": 1
+          },
+          {
+            "topic": "Prepositions of Time (at/on/in)",
+            "example": "We have a meeting at 2 PM on Monday.",
+            "day": 2
+          },
+          {
+            "topic": "Polite requests (Can/Could)",
+            "example": "Could you approve my PR?",
+            "day": 3
+          },
+          {
+            "topic": "Present Continuous (đang làm)",
+            "example": "I'm working on the payment API.",
+            "day": 4
+          },
+          {
+            "topic": "Past tense -ed pronunciation",
+            "example": "fixed /fikst/, tested /testɪd/",
+            "day": 4
+          }
+        ],
+        "selfRating": {
+          "categories": [
+            {
+              "name": "Từ vựng - nhớ được bao nhiêu",
+              "maxScore": 10
+            },
+            {
+              "name": "Nói - tự tin khi nói",
+              "maxScore": 10
+            },
+            {
+              "name": "Nghe - hiểu câu hỏi",
+              "maxScore": 10
+            },
+            {
+              "name": "Viết - viết câu đúng",
+              "maxScore": 10
+            }
+          ]
+        },
+        "nextWeekPreview": {
+          "week": 3,
+          "topic": "Emails & Messages",
+          "preview": [
+            "Cách viết email chuyên nghiệp",
+            "Mở đầu và kết thúc email",
+            "Hỏi và trả lời qua email",
+            "Gửi tin nhắn trên Slack/Teams"
+          ]
+        }
+      },
+      "roleplayPrompt": "Roleplay as my foreign team lead running a daily standup meeting. Follow this standup format and ask me: 1) 'What did you work on yesterday?', 2) 'What are you working on today?', 3) 'Do you have any blockers?', 4) Then ask a follow-up question about my schedule or tasks, 5) End with 'Thanks for the update!'. After the conversation, give me: Score X/10, Top 3 mistakes to fix, 1 thing I did well. Explain everything in Vietnamese."
+    }
+  ]
+}

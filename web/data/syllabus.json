@@ -1,0 +1,423 @@
+{
+  "title": "English for Developer",
+  "subtitle": "Giao tiep co ban voi sep va khach nuoc ngoai",
+  "teacher": "Claude AI",
+  "student": "Viet Vu",
+  "level": "Beginner (A1-A2)",
+  "totalWeeks": 24,
+  "totalVocabulary": 768,
+  "settings": {
+    "dailyMinutes": 30,
+    "daysPerWeek": 5,
+    "startDate": "2026-03-22",
+    "wordsPerDay": 8,
+    "wordsPerWeek": 32
+  },
+  "dailyStructure": [
+    { "part": "Warm-up", "duration": 3, "description": "Ôn 5 từ vựng hôm qua" },
+    { "part": "Bài học mới", "duration": 12, "description": "Từ vựng + câu mẫu + ngữ pháp mini" },
+    { "part": "Luyện tập", "duration": 10, "description": "Roleplay / viết câu / nghe" },
+    { "part": "Wrap-up", "duration": 5, "description": "Ghi chú từ mới + tự đánh giá" }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "Survival English",
+      "description": "Xây nền tảng - hiểu được và có phản xạ cơ bản",
+      "weekRange": "1-8",
+      "expectedOutcome": "Tự giới thiệu bản thân 1 phút, đọc email cơ bản, hiểu ~50% nội dung standup",
+      "weeks": [
+        {
+          "week": 1,
+          "topic": "Introduce Yourself",
+          "goal": "Giới thiệu bản thân 30 giây",
+          "status": "current",
+          "vocabularyCount": 32,
+          "keyPatterns": ["I'm a...", "I work at/on...", "I specialize in...", "I'm currently..."],
+          "days": [
+            { "day": 1, "title": "Introduce Yourself Basics", "words": 8 },
+            { "day": 2, "title": "Your Skills", "words": 8 },
+            { "day": 3, "title": "Team & Company", "words": 8 },
+            { "day": 4, "title": "Current Project", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 2,
+          "topic": "Daily Tasks",
+          "goal": "Mô tả việc làm hàng ngày rõ ràng",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["First I..., then I...", "I need to...", "I'm done with..."],
+          "days": [
+            { "day": 1, "title": "Coding Tasks", "words": 8 },
+            { "day": 2, "title": "Code Review & Testing", "words": 8 },
+            { "day": 3, "title": "Tools & Environment", "words": 8 },
+            { "day": 4, "title": "Reporting Status", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 3,
+          "topic": "My Work & Team",
+          "goal": "Mô tả công việc hàng ngày và lịch trình",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["I usually...", "Every day I...", "I'm working on... vs I worked on..."],
+          "days": [
+            { "day": 1, "title": "Daily Routine", "words": 8 },
+            { "day": 2, "title": "Schedule & Meetings", "words": 8 },
+            { "day": 3, "title": "Team Collaboration", "words": 8 },
+            { "day": 4, "title": "Work in Progress", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 4,
+          "topic": "Numbers, Time & Dates",
+          "goal": "Nói về deadline, thời gian, số liệu",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["It takes about...", "The deadline is...", "We have X days left"],
+          "days": [
+            { "day": 1, "title": "Numbers & Estimates", "words": 8 },
+            { "day": 2, "title": "Dates & Deadlines", "words": 8 },
+            { "day": 3, "title": "Duration & Time Phrases", "words": 8 },
+            { "day": 4, "title": "Sprint & Planning Numbers", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 5,
+          "topic": "Asking Questions",
+          "goal": "Đặt câu hỏi cơ bản trong công việc",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["Could you...?", "What do you mean by...?", "Can you clarify...?"],
+          "days": [
+            { "day": 1, "title": "Yes/No Questions", "words": 8 },
+            { "day": 2, "title": "Wh- Questions (What, When, How)", "words": 8 },
+            { "day": 3, "title": "Asking for Clarification", "words": 8 },
+            { "day": 4, "title": "Polite Requests & Questions", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 6,
+          "topic": "Problems & Solutions",
+          "goal": "Báo cáo bug, vấn đề kỹ thuật",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["There's a bug in...", "The issue is...", "I think we should..."],
+          "days": [
+            { "day": 1, "title": "Reporting Bugs", "words": 8 },
+            { "day": 2, "title": "Describing Technical Issues", "words": 8 },
+            { "day": 3, "title": "Suggesting Solutions", "words": 8 },
+            { "day": 4, "title": "Escalating Problems", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 7,
+          "topic": "Simple Requests",
+          "goal": "Nhờ giúp đỡ, xin phép lịch sự",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["Could you help me with...?", "Would it be possible to...?", "I'd like to..."],
+          "days": [
+            { "day": 1, "title": "Asking for Help", "words": 8 },
+            { "day": 2, "title": "Making Polite Requests", "words": 8 },
+            { "day": 3, "title": "Offering Help", "words": 8 },
+            { "day": 4, "title": "Saying No Politely", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 8,
+          "topic": "Review & Test Phase 1",
+          "goal": "Kiểm tra tổng hợp Phase 1",
+          "status": "locked",
+          "vocabularyCount": 0,
+          "keyPatterns": [],
+          "days": [
+            { "day": 1, "title": "Vocabulary Review (Week 1-4)", "words": 0 },
+            { "day": 2, "title": "Vocabulary Review (Week 5-7)", "words": 0 },
+            { "day": 3, "title": "Pattern & Speaking Review", "words": 0 },
+            { "day": 4, "title": "Full Mock Meeting", "words": 0 },
+            { "day": 5, "title": "Phase 1 Test & Self-Assessment", "words": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Work Communication",
+      "description": "Giao tiếp thực tế - meeting, email, chat",
+      "weekRange": "9-16",
+      "expectedOutcome": "Viết email tự tin, họp 1:1 được, báo cáo tiến độ rõ ràng",
+      "weeks": [
+        {
+          "week": 9,
+          "topic": "Daily Standup",
+          "goal": "Báo cáo standup tự tin",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["Yesterday I...", "Today I will...", "I'm blocked by..."],
+          "days": [
+            { "day": 1, "title": "Standup Format: Yesterday", "words": 8 },
+            { "day": 2, "title": "Standup Format: Today", "words": 8 },
+            { "day": 3, "title": "Blockers & Dependencies", "words": 8 },
+            { "day": 4, "title": "Full Standup Practice", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 10,
+          "topic": "Writing Emails (Basic)",
+          "goal": "Viết email ngắn, rõ ràng",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["I'm writing to...", "Please find attached...", "Let me know if..."],
+          "days": [
+            { "day": 1, "title": "Email Greetings & Closings", "words": 8 },
+            { "day": 2, "title": "Status Update Email", "words": 8 },
+            { "day": 3, "title": "Request & Follow-up Email", "words": 8 },
+            { "day": 4, "title": "Reply & Acknowledge Email", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 11,
+          "topic": "Writing Emails (Templates)",
+          "goal": "Dùng template email chuyên nghiệp",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["I'd like to request...", "As discussed...", "Could you please..."],
+          "days": [
+            { "day": 1, "title": "Deadline Extension Email", "words": 8 },
+            { "day": 2, "title": "Bug Report Email", "words": 8 },
+            { "day": 3, "title": "Meeting Recap Email", "words": 8 },
+            { "day": 4, "title": "Requirement Clarification Email", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 12,
+          "topic": "Meeting Basics",
+          "goal": "Tham gia meeting đơn giản",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["Can you repeat that?", "Let me clarify...", "My concern is..."],
+          "days": [
+            { "day": 1, "title": "Meeting Openers & Agenda", "words": 8 },
+            { "day": 2, "title": "Giving Updates in Meeting", "words": 8 },
+            { "day": 3, "title": "Asking Questions in Meeting", "words": 8 },
+            { "day": 4, "title": "Wrapping Up & Action Items", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 13,
+          "topic": "Explaining Technical Issues",
+          "goal": "Giải thích bug/issue bằng tiếng Anh đơn giản",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["The root cause is...", "It happens when...", "To fix this, we need to..."],
+          "days": [
+            { "day": 1, "title": "Describing What Happened", "words": 8 },
+            { "day": 2, "title": "Root Cause Analysis", "words": 8 },
+            { "day": 3, "title": "Impact & Severity", "words": 8 },
+            { "day": 4, "title": "Fix & Prevention", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 14,
+          "topic": "Confirming & Clarifying",
+          "goal": "Xác nhận và hỏi lại khi không hiểu",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["Just to confirm...", "Do you mean...?", "Let me make sure I understand..."],
+          "days": [
+            { "day": 1, "title": "Confirming Requirements", "words": 8 },
+            { "day": 2, "title": "Asking for Repetition", "words": 8 },
+            { "day": 3, "title": "Paraphrasing to Check", "words": 8 },
+            { "day": 4, "title": "Summarizing Agreements", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 15,
+          "topic": "Slack/Chat Communication",
+          "goal": "Chat công việc nhanh và chuyên nghiệp",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["Heads up:", "FYI:", "Quick question:"],
+          "days": [
+            { "day": 1, "title": "Chat Etiquette & Abbreviations", "words": 8 },
+            { "day": 2, "title": "Quick Updates on Slack", "words": 8 },
+            { "day": 3, "title": "Asking & Answering on Chat", "words": 8 },
+            { "day": 4, "title": "Thread Discussions", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 16,
+          "topic": "Review & Test Phase 2",
+          "goal": "Kiểm tra tổng hợp Phase 2",
+          "status": "locked",
+          "vocabularyCount": 0,
+          "keyPatterns": [],
+          "days": [
+            { "day": 1, "title": "Email Writing Test", "words": 0 },
+            { "day": 2, "title": "Meeting Simulation", "words": 0 },
+            { "day": 3, "title": "Technical Explanation Test", "words": 0 },
+            { "day": 4, "title": "Full Work Day Simulation", "words": 0 },
+            { "day": 5, "title": "Phase 2 Test & Self-Assessment", "words": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Professional",
+      "description": "Chuyên nghiệp hóa - demo, present, xử lý tình huống phức tạp",
+      "weekRange": "17-24",
+      "expectedOutcome": "Demo 10 phút tự tin, small talk thoải mái, viết spec/proposal cơ bản",
+      "weeks": [
+        {
+          "week": 17,
+          "topic": "Presenting Your Work",
+          "goal": "Trình bày công việc cho team/management",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["I'd like to walk you through...", "As you can see...", "The key takeaway is..."],
+          "days": [
+            { "day": 1, "title": "Presentation Openers", "words": 8 },
+            { "day": 2, "title": "Explaining Architecture", "words": 8 },
+            { "day": 3, "title": "Showing Results & Metrics", "words": 8 },
+            { "day": 4, "title": "Closing & Q&A", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 18,
+          "topic": "Demo a Feature",
+          "goal": "Demo sản phẩm/tính năng cho khách",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["Let me show you...", "This feature allows...", "As you can see here..."],
+          "days": [
+            { "day": 1, "title": "Setting Up the Demo", "words": 8 },
+            { "day": 2, "title": "Walking Through Features", "words": 8 },
+            { "day": 3, "title": "Handling Demo Issues", "words": 8 },
+            { "day": 4, "title": "Full Demo Practice", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 19,
+          "topic": "Handling Questions",
+          "goal": "Trả lời câu hỏi khó một cách tự tin",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["That's a great question...", "Let me get back to you on...", "To be honest..."],
+          "days": [
+            { "day": 1, "title": "Buying Time to Think", "words": 8 },
+            { "day": 2, "title": "Answering Technical Questions", "words": 8 },
+            { "day": 3, "title": "Handling Difficult Questions", "words": 8 },
+            { "day": 4, "title": "Redirecting & Deferring", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 20,
+          "topic": "Small Talk",
+          "goal": "Nói chuyện xã giao thoải mái với đồng nghiệp nước ngoài",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["How was your weekend?", "Have you tried...?", "That sounds great!"],
+          "days": [
+            { "day": 1, "title": "Weather & Weekend", "words": 8 },
+            { "day": 2, "title": "Food & Travel", "words": 8 },
+            { "day": 3, "title": "Hobbies & Interests", "words": 8 },
+            { "day": 4, "title": "Cultural Topics", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 21,
+          "topic": "Negotiation Basics",
+          "goal": "Thương lượng deadline, scope, resources",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["Would it be possible to...?", "What if we...?", "I understand your concern..."],
+          "days": [
+            { "day": 1, "title": "Negotiating Deadlines", "words": 8 },
+            { "day": 2, "title": "Discussing Scope Changes", "words": 8 },
+            { "day": 3, "title": "Resource & Priority Discussion", "words": 8 },
+            { "day": 4, "title": "Reaching Agreement", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 22,
+          "topic": "Writing Proposals",
+          "goal": "Viết đề xuất/tech spec ngắn bằng tiếng Anh",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["I propose that...", "The estimated effort is...", "The benefits include..."],
+          "days": [
+            { "day": 1, "title": "Proposal Structure", "words": 8 },
+            { "day": 2, "title": "Technical Specification Writing", "words": 8 },
+            { "day": 3, "title": "Estimation & Timeline", "words": 8 },
+            { "day": 4, "title": "Full Proposal Draft", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 23,
+          "topic": "Client Communication",
+          "goal": "Giao tiếp trực tiếp với khách hàng quốc tế",
+          "status": "locked",
+          "vocabularyCount": 32,
+          "keyPatterns": ["Thank you for your patience...", "We'll have this resolved by...", "I appreciate your feedback..."],
+          "days": [
+            { "day": 1, "title": "Client Meeting Etiquette", "words": 8 },
+            { "day": 2, "title": "Handling Complaints", "words": 8 },
+            { "day": 3, "title": "Progress Reports to Client", "words": 8 },
+            { "day": 4, "title": "Building Client Relationships", "words": 8 },
+            { "day": 5, "title": "Review & Practice", "words": 0 }
+          ]
+        },
+        {
+          "week": 24,
+          "topic": "Final Review & Test",
+          "goal": "Kiểm tra tổng kết toàn bộ 24 tuần",
+          "status": "locked",
+          "vocabularyCount": 0,
+          "keyPatterns": [],
+          "days": [
+            { "day": 1, "title": "Vocabulary Marathon (All Phases)", "words": 0 },
+            { "day": 2, "title": "Full Work Simulation", "words": 0 },
+            { "day": 3, "title": "Client Meeting Simulation", "words": 0 },
+            { "day": 4, "title": "Presentation & Demo Test", "words": 0 },
+            { "day": 5, "title": "Final Assessment & Next Steps", "words": 0 }
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": [
+    "Mỗi ngày 1 bài - không skip, không dồn bài",
+    "Sai cũng cứ nói - Claude sẽ sửa nhẹ nhàng, chỉ 2-3 lỗi chính",
+    "Ghi từ mới ngay - sau mỗi bài, từ mới tự động log vào vocabulary",
+    "Cuối tuần ôn tập - Thứ 7 ôn lại cả tuần, CN nghỉ",
+    "Hỏi Claude bất cứ lúc nào - 'Teach me today's lesson' để bắt đầu"
+  ],
+  "tools": {
+    "primary": ["Claude AI (roleplay, sửa lỗi, giải thích)", "Anki (flashcard từ vựng)"],
+    "secondary": ["NotebookLM (nghe tóm tắt)", "Notion (ghi chú, template email)", "Google Translate (nghe phát âm)"],
+    "pronunciation": ["Forvo.com (phát âm từ người bản xứ)", "YouGlish.com (nghe từ trong video thật)", "Claude Voice Mode (luyện nói 2 chiều)"]
+  }
+}

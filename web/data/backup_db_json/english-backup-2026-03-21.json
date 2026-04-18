@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "exportDate": "2026-03-21T09:28:07.471Z",
+  "progress": {
+    "completedLessons": [
+      "w01d01",
+      "w01d02"
+    ],
+    "streakDays": 2,
+    "lastStudyDate": "2026-03-21",
+    "totalMinutes": 5,
+    "currentWeek": 1,
+    "currentDay": 3
+  },
+  "vocabulary": [
+    {
+      "word": "developer",
+      "ipa": "/dɪˈveləpər/",
+      "meaning": "Lập trình viên",
+      "example": "I'm a backend developer.",
+      "category": "job-title",
+      "pronunciationVi": "đi-VE-lơ-pơ",
+      "audioTip": "Nhấn âm 2 (VE). Người Việt hay nhấn âm 1 sai. Nhớ đọc âm 'r' cuối nhẹ.",
+      "learned": false,
+      "dateLearned": "2026-03-20",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "backend",
+      "ipa": "/ˈbækend/",
+      "meaning": "Phía server (xử lý logic, database)",
+      "example": "I'm a backend developer.",
+      "category": "tech-term",
+      "pronunciationVi": "BÉC-en-đ",
+      "audioTip": "Nhấn âm 1 (BÉC). Nhớ đọc âm D cuối - đừng nuốt!",
+      "learned": false,
+      "dateLearned": "2026-03-20",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "company",
+      "ipa": "/ˈkʌmpəni/",
+      "meaning": "Công ty",
+      "example": "I work at a tech company.",
+      "category": "workplace",
+      "pronunciationVi": "CÁM-pơ-ni",
+      "audioTip": "Nhấn âm 1 (CÁM). Âm 'o' đọc như 'á' trong tiếng Việt.",
+      "learned": false,
+      "dateLearned": "2026-03-20",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "team",
+      "ipa": "/tiːm/",
+      "meaning": "Nhóm/đội",
+      "example": "My team has 5 members.",
+      "category": "workplace",
+      "pronunciationVi": "TIM (kéo dài)",
+      "audioTip": "Kéo dài âm 'i': TI-I-M. Không phải 'tim' ngắn như tiếng Việt.",
+      "learned": false,
+      "dateLearned": "2026-03-20",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "project",
+      "ipa": "/ˈprɑːdʒekt/",
+      "meaning": "Dự án",
+      "example": "I work on the booking project.",
+      "category": "work",
+      "pronunciationVi": "PRO-dzhéc-T",
+      "audioTip": "Danh từ: nhấn âm 1 (PRO). Nhớ đọc âm T cuối thật rõ - đừng nuốt!",
+      "learned": false,
+      "dateLearned": "2026-03-20",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪriəns/",
+      "meaning": "Kinh nghiệm",
+      "example": "I have 5 years of experience in PHP.",
+      "category": "career",
+      "pronunciationVi": "éc-SPIE-ri-ần-S",
+      "audioTip": "Nhấn âm 2 (SPIR). Nhớ đọc âm S cuối. Người Việt hay nuốt âm cuối.",
+      "learned": false,
+      "dateLearned": "2026-03-20",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "specialize",
+      "ipa": "/ˈspeʃəlaɪz/",
+      "meaning": "Chuyên về",
+      "example": "I specialize in backend development and AI.",
+      "category": "career",
+      "pronunciationVi": "SPE-shơ-lai-Z",
+      "audioTip": "Âm cuối là Z (rung dây thanh). Khác với S (không rung). Đặt tay lên cổ để cảm nhận.",
+      "learned": false,
+      "dateLearned": "2026-03-20",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "currently",
+      "ipa": "/ˈkɜːrəntli/",
+      "meaning": "Hiện tại",
+      "example": "I'm currently working on a chatbot project.",
+      "category": "time",
+      "pronunciationVi": "CƠ-rần-li",
+      "audioTip": "Nhấn âm 1 (CƠ). Âm 'r' cuộn lưỡi lên, không chạm vòm miệng.",
+      "learned": false,
+      "dateLearned": "2026-03-20",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "skill",
+      "ipa": "/skɪl/",
+      "meaning": "Kỹ năng",
+      "example": "My main skill is PHP.",
+      "category": "career",
+      "pronunciationVi": "SKIU",
+      "audioTip": "Âm 'sk' đầu - đọc nhanh liền. Âm 'l' cuối - đầu lưỡi chạm vòm miệng.",
+      "learned": false,
+      "dateLearned": "2026-03-21",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "familiar",
+      "ipa": "/fəˈmɪliər/",
+      "meaning": "Quen thuộc (với một công nghệ)",
+      "example": "I'm familiar with Laravel.",
+      "category": "proficiency",
+      "pronunciationVi": "phơ-MI-li-ơ",
+      "audioTip": "Nhấn âm 2 (MIL). Dùng với 'with': I'm familiar WITH something.",
+      "learned": false,
+      "dateLearned": "2026-03-21",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "proficient",
+      "ipa": "/prəˈfɪʃənt/",
+      "meaning": "Thành thạo",
+      "example": "I'm proficient in PHP.",
+      "category": "proficiency",
+      "pronunciationVi": "prơ-FI-shần",
+      "audioTip": "Nhấn âm 2 (FI). Dùng với 'in': I'm proficient IN something. Mức độ cao hơn 'familiar'.",
+      "learned": false,
+      "dateLearned": "2026-03-21",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "framework",
+      "ipa": "/ˈfreɪmwɜːrk/",
+      "meaning": "Khung phần mềm (Laravel, React...)",
+      "example": "I use Laravel framework.",
+      "category": "tech-term",
+      "pronunciationVi": "PHRÊM-uơk",
+      "audioTip": "Nhấn âm 1 (PHRÊM). Âm 'fr' đầu - môi dưới chạm răng trên rồi thổi hơi.",
+      "learned": false,
+      "dateLearned": "2026-03-21",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "database",
+      "ipa": "/ˈdeɪtəbeɪs/",
+      "meaning": "Cơ sở dữ liệu (MySQL, PostgreSQL...)",
+      "example": "I work with MySQL database.",
+      "category": "tech-term",
+      "pronunciationVi": "ĐÊI-tơ-bêi-s",
+      "audioTip": "Nhấn âm 1 (ĐÊI). Âm 'base' đọc là 'bêi-s' không phải 'bay'. Nhớ âm S cuối.",
+      "learned": false,
+      "dateLearned": "2026-03-21",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "build",
+      "ipa": "/bɪld/",
+      "meaning": "Xây dựng (API, hệ thống...)",
+      "example": "I build APIs and backend systems.",
+      "category": "action",
+      "pronunciationVi": "BIU-đ",
+      "audioTip": "Âm 'ui' không phải 'i' ngắn. Âm D cuối - rung nhẹ dây thanh.",
+      "learned": false,
+      "dateLearned": "2026-03-21",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "tool",
+      "ipa": "/tuːl/",
+      "meaning": "Công cụ (Docker, Git, VS Code...)",
+      "example": "I use Docker as a tool.",
+      "category": "tech-term",
+      "pronunciationVi": "TUU-ờ",
+      "audioTip": "Âm 'oo' kéo dài. Âm 'l' cuối - đầu lưỡi chạm vòm miệng.",
+      "learned": false,
+      "dateLearned": "2026-03-21",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    },
+    {
+      "word": "learning",
+      "ipa": "/ˈlɜːrnɪŋ/",
+      "meaning": "Đang học",
+      "example": "I'm learning AI development.",
+      "category": "action",
+      "pronunciationVi": "LƠ-ning",
+      "audioTip": "Nhấn âm 1 (LƠ). Âm 'r' giữa - cuộn lưỡi. Âm 'ng' cuối - như 'ng' trong tiếng Việt.",
+      "learned": false,
+      "dateLearned": "2026-03-21",
+      "timesReviewed": 1,
+      "weekLearned": 1
+    }
+  ],
+  "dailyLog": [
+    {
+      "date": "2026-03-20",
+      "minutes": 1,
+      "wordsLearned": 8,
+      "lessonCompleted": "w01d01"
+    },
+    {
+      "date": "2026-03-21",
+      "minutes": 4,
+      "wordsLearned": 8,
+      "lessonCompleted": "w01d02"
+    }
+  ],
+  "srs": {
+    "developer": {
+      "word": "developer",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "backend": {
+      "word": "backend",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "company": {
+      "word": "company",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "team": {
+      "word": "team",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "project": {
+      "word": "project",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "experience": {
+      "word": "experience",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "specialize": {
+      "word": "specialize",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "currently": {
+      "word": "currently",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "skill": {
+      "word": "skill",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "familiar": {
+      "word": "familiar",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "proficient": {
+      "word": "proficient",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "framework": {
+      "word": "framework",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "database": {
+      "word": "database",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "build": {
+      "word": "build",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "tool": {
+      "word": "tool",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    },
+    "learning": {
+      "word": "learning",
+      "interval": 1,
+      "easeFactor": 2.5,
+      "nextReview": "2026-03-21",
+      "repetitions": 0
+    }
+  },
+  "score": 0
+}
